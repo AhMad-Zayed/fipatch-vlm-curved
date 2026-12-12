@@ -29,8 +29,9 @@ setup:
   patch by 14–21 percentage points (pp) on the images each probe still classifies correctly.
 - Optimizing on the curved rendering recovered most of that loss (+12 to +19 pp; exact McNemar,
   Holm-adjusted p ≤ 5.7×10⁻⁶).
-- ResNet-50 showed no statistically significant curvature effect (paired 95% CIs within −2 to
-  +3 pp).
+- For ResNet-50 at 90°, the primary paired comparisons found no statistically significant
+  difference between flat-to-curved transfer and curvature-aware optimization at either radius
+  cap.
 
 Curvature is modeled by a 2D cylinder-rendering proxy rather than physical optics, and the numbers
 are not a replication of the paper's tables.
@@ -203,7 +204,7 @@ an architectural cause or predict physical performance.
 
 ```
 python -m venv .venv
-.venv\Scripts\activate                 # Windows (tested); Linux: source .venv/bin/activate
+.venv\Scripts\activate                 # Windows; Linux: source .venv/bin/activate
 pip install -r requirements.lock.txt --extra-index-url https://download.pytorch.org/whl/cu124
 python -c "import torchvision; [torchvision.datasets.GTSRB('data', split=s, download=True) for s in ('train','test')]"
 python -m src.selftest                 # 32 model-free checks
@@ -217,9 +218,10 @@ python -m src.exp3_diag                # mask and l2 diagnostics, example grids,
 python -m src.run_experiments --mode full && python -m src.validity && python -m src.plots   # Exp 2
 ```
 
-Tested only on Windows 11 with Python 3.12.0, the pinned PyTorch 2.6.0+cu124 (CUDA 12.4) builds
-and one NVIDIA GeForce RTX 4070 Laptop GPU (8 GB), where the timings were measured. Linux is
-untested; macOS would need a different PyTorch build. Seeds are fixed; other hardware may differ
+The run configurations record PyTorch 2.6.0+cu124 (CUDA 12.4), and `requirements.lock.txt` pins
+the Python package versions; the code requires a CUDA GPU. The archived Exp 1 report lists an NVIDIA RTX
+4070 Laptop GPU (8 GB) and Python 3.12. No run log records the hardware, so the timings above are
+approximate. Other platforms are untested; macOS would need a different PyTorch build. Seeds are fixed; other hardware may differ
 slightly on borderline predictions. Weights, data and the paper are not included; see
 [reproducibility levels](docs/methodology_and_files.md#reproducibility) for what the tracked files
 support, plus methodology and file listings.
@@ -227,5 +229,5 @@ support, plus methodology and file listings.
 ## Academic use and tooling note
 
 This repository is an independent robustness evaluation on a public benchmark, for academic
-research only. AI coding assistants helped implement scripts and plots and helped edit the
-documentation; the experimental design, auditing and interpretation are the author's own.
+research only. AI coding assistants helped implement scripts, produce figures, check reported
+results, and edit the documentation.

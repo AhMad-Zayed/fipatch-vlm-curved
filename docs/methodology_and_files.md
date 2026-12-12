@@ -22,7 +22,7 @@ Supplementary material for the [main README](../README.md).
 | Curvature | Exp 3: arcs 30°, 60°, 90°; Exp 2: 15°, 30°, 45°, 60°, 90° (0° = flat); camera at 3× sign width; Lambert shading cos t |
 | Radius caps | Exp 3: r_max = 3, 5 px; Exp 2: 3, 5, 7 px and 15 px (the paper's App. C setting); radii are in pixels at 32×32 |
 | Statistics | Wilson and percentile-bootstrap 95% CIs (10,000 image resamples), exact two-sided McNemar tests, Holm correction over the six primary Exp 3 tests |
-| Hardware and software | Windows 11, one NVIDIA GeForce RTX 4070 Laptop GPU (8 GB), Python 3.12.0, PyTorch 2.6.0+cu124 and torchvision 0.21.0+cu124 (CUDA 12.4), fixed seeds (`requirements.lock.txt`). No other platform has been tested. |
+| Hardware and software | PyTorch 2.6.0+cu124 (CUDA 12.4), recorded in each `run_config.json`; full package list in `requirements.lock.txt`; a CUDA GPU is required (`src/repro.py`); fixed seeds. The archived Exp 1 report lists an NVIDIA RTX 4070 Laptop GPU (8 GB) and Python 3.12; no run log records the hardware or operating system. |
 
 ### Conditions (per image, model and r_max)
 
@@ -98,7 +98,7 @@ The tracked files support four levels of reproduction, with different requiremen
 |---|---|---|
 | Check the reported statistics | the repository only | every table in the README and docs can be read from `stats_summary.txt`, `metrics.csv`, `mcnemar.csv`, `transfer_matrix.csv` and `diagnostic_report.txt`; paired comparisons can be recomputed from `per_image.csv` |
 | Redraw figures | the repository and the Python environment | `python -m src.plots` (Exp 2) and `python -m src.exp3_plots` (Exp 3) read the tracked CSVs; `python -m src.exp3_diag` also needs the GTSRB test data and the three checkpoints, because it re-renders and re-scores patches |
-| Re-run the experiments | GTSRB, trained checkpoints, a CUDA GPU | the commands in the README's Reproduce section; Exp 3 took about 88 min on the tested GPU |
+| Re-run the experiments | GTSRB, trained checkpoints, a CUDA GPU | the commands in the README's Reproduce section; the Exp 3 log records about 88 min of run time |
 | Retrain the models | GTSRB and a CUDA GPU | `python -m src.models --train`, `--train-probe`, `--train-probe-b16`; retrained weights are not guaranteed to be bit-identical to the ones used here, so borderline predictions downstream may differ |
 
 Intentionally excluded from the repository: model weights (`*.pt`; their metadata is in each
