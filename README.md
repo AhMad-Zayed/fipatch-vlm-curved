@@ -28,7 +28,7 @@ setup:
 - Bending the sign to 90° lowered the conditional attack success rate (ASR) of a flat-optimized
   patch by 14–21 percentage points (pp) on the images each probe still classifies correctly.
 - Optimizing on the curved rendering recovered most of that loss (+12 to +19 pp; exact McNemar,
-  Holm-adjusted p ≤ 5.7×10⁻⁶).
+  Holm-adjusted p < 5.8×10⁻⁶).
 - For ResNet-50 at 90°, the primary paired comparisons found no statistically significant
   difference between flat-to-curved transfer and curvature-aware optimization at either radius
   cap.

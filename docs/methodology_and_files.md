@@ -97,7 +97,9 @@ The tracked files support four levels of reproduction, with different requiremen
 | Level | What it needs | How |
 |---|---|---|
 | Check the reported statistics | the repository only | every table in the README and docs can be read from `stats_summary.txt`, `metrics.csv`, `mcnemar.csv`, `transfer_matrix.csv` and `diagnostic_report.txt`; paired comparisons can be recomputed from `per_image.csv` |
-| Redraw figures | the repository and the Python environment | `python -m src.plots` (Exp 2) and `python -m src.exp3_plots` (Exp 3) read the tracked CSVs; `python -m src.exp3_diag` also needs the GTSRB test data and the three checkpoints, because it re-renders and re-scores patches |
+| Redraw Exp 3 summary plots | Python environment and tracked CSVs | `python -m src.exp3_plots` reads the saved results. |
+| Redraw Exp 2 figures and verify predictions | Python environment, tracked results, GTSRB test images, model weights, and a CUDA GPU | `python -m src.plots` draws the summary plots from the saved results, uses the test images for example grids, and loads the models on CUDA for the final prediction check. |
+| Recreate Exp 3 diagnostic grids | Python environment, tracked results, GTSRB test images, model weights (including the three trained checkpoints), and a CUDA GPU | `python -m src.exp3_diag` re-renders the examples and scores the saved patches. |
 | Re-run the experiments | GTSRB, trained checkpoints, a CUDA GPU | the commands in the README's Reproduce section; the Exp 3 log records about 88 min of run time |
 | Retrain the models | GTSRB and a CUDA GPU | `python -m src.models --train`, `--train-probe`, `--train-probe-b16`; retrained weights are not guaranteed to be bit-identical to the ones used here, so borderline predictions downstream may differ |
 
