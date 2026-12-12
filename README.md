@@ -229,5 +229,4 @@ support, plus methodology and file listings.
 ## Academic use and tooling note
 
 This repository is an independent robustness evaluation on a public benchmark, for academic
-research only. AI coding assistants helped implement scripts, produce figures, check reported
-results, and edit the documentation.
+research only. I directed the implementation and used AI coding tools to help write the scripts.
