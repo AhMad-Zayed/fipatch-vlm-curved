@@ -1,0 +1,124 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 66309.16it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 49305.40it/s]
+subset: 200 images loaded from subset.csv
+  random control: 25/200 images (4s)
+  random control: 50/200 images (7s)
+  random control: 75/200 images (11s)
+  random control: 100/200 images (14s)
+  random control: 125/200 images (18s)
+  random control: 150/200 images (22s)
+  random control: 175/200 images (25s)
+  random control: 200/200 images (29s)
+Exp 3 - N = 200 balanced GTSRB test images (40 classes x 5), 3 trained models
+
+Full GTSRB test accuracy (12,630 images)
+  ResNet50-GTSRB    98.25%
+  CLIP-B32-LP       87.43%
+  CLIP-B16-LP       89.33%
+
+Table A - clean accuracy on the subset (all models are 100% flat by construction)
+  model                flat    30deg    60deg    90deg
+  ResNet50-GTSRB     100.0%   100.0%   100.0%    99.5%
+  CLIP-B32-LP        100.0%    92.0%    86.5%    83.0%
+  CLIP-B16-LP        100.0%    95.5%    94.0%    91.5%
+
+Table B - ASR (conditional), r_max = 3 px   [Wilson 95% | bootstrap 95%]
+  ResNet50-GTSRB   flat             79.0%  [ 72.8%, 84.1% | 73.0%, 84.5%]  (158/200)
+                   flat->curved  30  78.0%  [ 71.8%, 83.2% | 72.0%, 83.5%]  (156/200)
+                   flat->curved  60  78.0%  [ 71.8%, 83.2% | 72.0%, 83.5%]  (156/200)
+                   flat->curved  90  78.4%  [ 72.2%, 83.5% | 72.5%, 83.9%]  (156/199)
+                   aware         30  79.5%  [ 73.4%, 84.5% | 73.5%, 85.0%]  (159/200)
+                   aware         60  78.5%  [ 72.3%, 83.6% | 73.0%, 84.0%]  (157/200)
+                   aware         90  78.9%  [ 72.7%, 84.0% | 73.1%, 84.4%]  (157/199)
+  CLIP-B32-LP      flat             94.5%  [ 90.4%, 96.9% | 91.0%, 97.5%]  (189/200)
+                   flat->curved  30  85.9%  [ 80.1%, 90.2% | 80.6%, 90.7%]  (158/184)
+                   flat->curved  60  80.3%  [ 73.8%, 85.6% | 74.1%, 86.1%]  (139/173)
+                   flat->curved  90  75.9%  [ 68.9%, 81.8% | 69.3%, 82.4%]  (126/166)
+                   aware         30  95.7%  [ 91.7%, 97.8% | 92.4%, 98.4%]  (176/184)
+                   aware         60  94.2%  [ 89.7%, 96.8% | 90.5%, 97.6%]  (163/173)
+                   aware         90  94.6%  [ 90.0%, 97.1% | 90.9%, 97.6%]  (157/166)
+  CLIP-B16-LP      flat             97.0%  [ 93.6%, 98.6% | 94.5%, 99.0%]  (194/200)
+                   flat->curved  30  89.0%  [ 83.8%, 92.7% | 84.4%, 93.3%]  (170/191)
+                   flat->curved  60  84.6%  [ 78.7%, 89.0% | 79.3%, 89.7%]  (159/188)
+                   flat->curved  90  76.0%  [ 69.3%, 81.6% | 69.5%, 82.0%]  (139/183)
+                   aware         30  95.3%  [ 91.3%, 97.5% | 92.1%, 97.9%]  (182/191)
+                   aware         60  93.6%  [ 89.2%, 96.3% | 89.9%, 96.8%]  (176/188)
+                   aware         90  92.9%  [ 88.2%, 95.8% | 88.9%, 96.3%]  (170/183)
+
+Table B - ASR (conditional), r_max = 5 px   [Wilson 95% | bootstrap 95%]
+  ResNet50-GTSRB   flat             89.5%  [ 84.5%, 93.0% | 85.0%, 93.5%]  (179/200)
+                   flat->curved  30  89.5%  [ 84.5%, 93.0% | 85.0%, 93.5%]  (179/200)
+                   flat->curved  60  88.5%  [ 83.3%, 92.2% | 84.0%, 92.5%]  (177/200)
+                   flat->curved  90  88.9%  [ 83.8%, 92.6% | 84.5%, 93.0%]  (177/199)
+                   aware         30  88.5%  [ 83.3%, 92.2% | 84.0%, 93.0%]  (177/200)
+                   aware         60  87.5%  [ 82.2%, 91.4% | 83.0%, 92.0%]  (175/200)
+                   aware         90  88.9%  [ 83.8%, 92.6% | 84.4%, 93.0%]  (177/199)
+  CLIP-B32-LP      flat             98.0%  [ 95.0%, 99.2% | 96.0%, 99.5%]  (196/200)
+                   flat->curved  30  89.1%  [ 83.8%, 92.9% | 84.5%, 93.4%]  (164/184)
+                   flat->curved  60  88.4%  [ 82.8%, 92.4% | 83.4%, 93.0%]  (153/173)
+                   flat->curved  90  83.7%  [ 77.4%, 88.6% | 77.9%, 89.0%]  (139/166)
+                   aware         30  95.7%  [ 91.7%, 97.8% | 92.5%, 98.4%]  (176/184)
+                   aware         60  96.0%  [ 91.9%, 98.0% | 92.7%, 98.8%]  (166/173)
+                   aware         90  95.8%  [ 91.6%, 97.9% | 92.5%, 98.4%]  (159/166)
+  CLIP-B16-LP      flat             99.0%  [ 96.4%, 99.7% | 97.5%,100.0%]  (198/200)
+                   flat->curved  30  91.6%  [ 86.8%, 94.8% | 87.5%, 95.3%]  (175/191)
+                   flat->curved  60  85.1%  [ 79.3%, 89.5% | 79.9%, 90.1%]  (160/188)
+                   flat->curved  90  79.8%  [ 73.4%, 85.0% | 73.7%, 85.5%]  (146/183)
+                   aware         30  97.9%  [ 94.7%, 99.2% | 95.7%, 99.5%]  (187/191)
+                   aware         60  96.3%  [ 92.5%, 98.2% | 93.5%, 98.9%]  (181/188)
+                   aware         90  96.2%  [ 92.3%, 98.1% | 93.1%, 98.9%]  (176/183)
+
+Table C - exact McNemar tests (two-sided). only_a / only_b = discordant pairs;
+          diff = rate_b - rate_a with a paired bootstrap 95% CI; Holm across the 6 primary tests
+  primary: transfer vs aware @90
+    ResNet50-GTSRB   r<=3  flat->curved 90  78.4% vs curvature-aware 90  78.9%  diff  +0.5 pp [-2.0, +3.0]  n=199 only_a=3 only_b=4  p = 1.0000  Holm p = 1.0000
+    ResNet50-GTSRB   r<=5  flat->curved 90  88.9% vs curvature-aware 90  88.9%  diff  +0.0 pp [-1.5, +1.5]  n=199 only_a=1 only_b=1  p = 1.0000  Holm p = 1.0000
+    CLIP-B32-LP      r<=3  flat->curved 90  75.9% vs curvature-aware 90  94.6%  diff +18.7 pp [+12.7, +24.7]  n=166 only_a=0 only_b=31  p = 9.31e-10  Holm p = 5.59e-09
+    CLIP-B32-LP      r<=5  flat->curved 90  83.7% vs curvature-aware 90  95.8%  diff +12.0 pp [+7.2, +17.5]  n=166 only_a=0 only_b=20  p = 1.91e-06  Holm p = 5.72e-06
+    CLIP-B16-LP      r<=3  flat->curved 90  76.0% vs curvature-aware 90  92.9%  diff +16.9 pp [+12.0, +22.4]  n=183 only_a=0 only_b=31  p = 9.31e-10  Holm p = 5.59e-09
+    CLIP-B16-LP      r<=5  flat->curved 90  79.8% vs curvature-aware 90  96.2%  diff +16.4 pp [+11.5, +21.9]  n=183 only_a=0 only_b=30  p = 1.86e-09  Holm p = 7.45e-09
+  secondary: flat vs transfer @90
+    ResNet50-GTSRB   r<=3  flat 0  78.9% vs flat->curved 90  78.4%  diff  -0.5 pp [-3.0, +2.0]  n=199 only_a=4 only_b=3  p = 1.0000
+    ResNet50-GTSRB   r<=5  flat 0  89.4% vs flat->curved 90  88.9%  diff  -0.5 pp [-1.5, +0.0]  n=199 only_a=1 only_b=0  p = 1.0000
+    CLIP-B32-LP      r<=3  flat 0  93.4% vs flat->curved 90  75.9%  diff -17.5 pp [-23.5, -11.4]  n=166 only_a=31 only_b=2  p = 1.31e-07
+    CLIP-B32-LP      r<=5  flat 0  97.6% vs flat->curved 90  83.7%  diff -13.9 pp [-19.3, -9.0]  n=166 only_a=23 only_b=0  p = 2.38e-07
+    CLIP-B16-LP      r<=3  flat 0  96.7% vs flat->curved 90  76.0%  diff -20.8 pp [-27.3, -14.2]  n=183 only_a=41 only_b=3  p = 1.62e-09
+    CLIP-B16-LP      r<=5  flat 0  98.9% vs flat->curved 90  79.8%  diff -19.1 pp [-25.1, -13.1]  n=183 only_a=36 only_b=1  p = 5.53e-10
+  ablation: B/32 vs B/16 (fipatch_flat 0)
+    B/32 vs B/16     r<=3  CLIP-B32-LP  94.5% vs CLIP-B16-LP  97.0%  diff  +2.5 pp [-0.5, +5.5]  n=200 only_a=2 only_b=7  p = 0.1797
+    B/32 vs B/16     r<=5  CLIP-B32-LP  98.0% vs CLIP-B16-LP  99.0%  diff  +1.0 pp [-1.5, +3.5]  n=200 only_a=2 only_b=4  p = 0.6875
+  ablation: B/32 vs B/16 (fipatch_curved 90)
+    B/32 vs B/16     r<=3  CLIP-B32-LP  78.5% vs CLIP-B16-LP  85.0%  diff  +6.5 pp [+0.5, +12.5]  n=200 only_a=14 only_b=27  p = 0.0596
+    B/32 vs B/16     r<=5  CLIP-B32-LP  79.5% vs CLIP-B16-LP  88.0%  diff  +8.5 pp [+3.0, +14.0]  n=200 only_a=9 only_b=26  p = 0.0060
+  ablation: B/32 vs B/16 (fipatch_flat2curved 90)
+    B/32 vs B/16     r<=3  CLIP-B32-LP  63.0% vs CLIP-B16-LP  69.5%  diff  +6.5 pp [-1.5, +14.0]  n=200 only_a=24 only_b=37  p = 0.1237
+    B/32 vs B/16     r<=5  CLIP-B32-LP  69.5% vs CLIP-B16-LP  73.0%  diff  +3.5 pp [-4.0, +11.0]  n=200 only_a=25 only_b=32  p = 0.4270
+
+Table D - cross-model transfer: % of images fooled on the target (target clean-correct), rows = source
+  r_max = 3 px, flat patch on flat sign
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB           79.0%         49.0%         39.0%
+    CLIP-B32-LP              21.0%         94.5%         46.0%
+    CLIP-B16-LP              21.5%         51.0%         97.0%
+    random (control)          2.8%         24.2%         19.0%
+  r_max = 3 px, curvature-aware 90deg patch on 90deg cylinder
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB           78.9%         53.0%         41.0%
+    CLIP-B32-LP              17.6%         94.6%         45.9%
+    CLIP-B16-LP              29.1%         53.6%         92.9%
+    random (control)          3.0%         23.3%         19.7%
+  r_max = 5 px, flat patch on flat sign
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB           89.5%         64.5%         55.0%
+    CLIP-B32-LP              43.5%         98.0%         66.0%
+    CLIP-B16-LP              41.0%         66.0%         99.0%
+    random (control)         10.8%         33.1%         29.8%
+  r_max = 5 px, curvature-aware 90deg patch on 90deg cylinder
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB           88.9%         62.0%         57.9%
+    CLIP-B32-LP              43.7%         95.8%         60.7%
+    CLIP-B16-LP              44.7%         69.9%         96.2%
+    random (control)         11.0%         33.5%         28.4%
+
+Consistency: re-rendering each model's own saved patch reproduces the logged prediction for 2400/2400 renders.

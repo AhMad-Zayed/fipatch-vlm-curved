@@ -1,0 +1,66 @@
+=== 1a. localize_sign method over the N = 200 Exp 3 images ===
+mask_method
+color       86
+fallback    69
+canny       45
+re-computed now, identical to logged: True
+
+=== 1b. successful r<=3 patches whose ink lies off the GT sign shape (GTSRB ROI + class shape) ===
+off = share of ink pixels outside the sign; 'mostly off' = >50% of ink off-sign
+   model    patch  successes  any ink off-sign  >25% off  >50% off (mostly off)  100% off  of which fallback imgs (>50% off)  median off_frac
+ResNet50     flat        158                 2         0                      0         0                                  0              0.0
+ResNet50 aware 90        157                 1         1                      0         0                                  0              0.0
+ B/32 LP     flat        189                27        20                     14         7                                  2              0.0
+ B/32 LP aware 90        157                16         9                      5         3                                  0              0.0
+ B/16 LP     flat        194                29        18                     14         3                                  1              0.0
+ B/16 LP aware 90        170                18        10                      7         4                                  0              0.0
+
+=== 1c. ASR (Eq. 13, % of N) and exact McNemar, transfer vs aware @90 ===
+-- all 200 images (should reproduce metrics.csv / mcnemar.csv) --
+   model  r_max   N  flat  flat->90  aware 90  McNemar pairs  xfer-only  aware-only p_exact
+ResNet50    3.0 200  79.0      78.0      78.5            199          3           4       1
+ResNet50    5.0 200  89.5      88.5      88.5            199          1           1       1
+ B/32 LP    3.0 200  94.5      63.0      78.5            166          0          31 9.3e-10
+ B/32 LP    5.0 200  98.0      69.5      79.5            166          0          20 1.9e-06
+ B/16 LP    3.0 200  97.0      69.5      85.0            183          0          31 9.3e-10
+ B/16 LP    5.0 200  99.0      73.0      88.0            183          0          30 1.9e-09
+-- localize_sign succeeded (no fallback): 131 images --
+   model  r_max   N  flat  flat->90  aware 90  McNemar pairs  xfer-only  aware-only p_exact
+ResNet50    3.0 131  71.8      71.8      71.8            131          3           3       1
+ResNet50    5.0 131  85.5      84.7      84.7            131          1           1       1
+ B/32 LP    3.0 131  93.1      58.0      77.9            110          0          26   3e-08
+ B/32 LP    5.0 131  96.9      64.9      78.6            110          0          18 7.6e-06
+ B/16 LP    3.0 131  96.2      63.4      82.4            118          0          25   6e-08
+ B/16 LP    5.0 131  99.2      66.4      84.7            118          0          24 1.2e-07
+-- strict: no fallback AND no r<=3 flat/aware-90 patch of any model >50% off-sign: 107 images --
+   model  r_max   N  flat  flat->90  aware 90  McNemar pairs  xfer-only  aware-only p_exact
+ResNet50    3.0 107  77.6      78.5      77.6            107          3           2       1
+ResNet50    5.0 107  91.6      91.6      91.6            107          1           1       1
+ B/32 LP    3.0 107  93.5      67.3      80.4             91          0          14 0.00012
+ B/32 LP    5.0 107  97.2      72.0      80.4             91          0           9  0.0039
+ B/16 LP    3.0 107  95.3      65.4      82.2             95          0          18 7.6e-06
+ B/16 LP    5.0 107  99.1      68.2      84.1             95          0          17 1.5e-05
+
+=== 2. l2 = 1.0 vs 1.35, re-rendered saved r<=3 patches (each model scored on its own patches) ===
+          flat       flat->90       aware 90      
+          1.35  1.00     1.35  1.00     1.35  1.00
+model                                             
+ResNet50  79.0  59.0     78.0  60.5     78.5  61.0
+B/32 LP   94.5  80.5     63.0  57.5     78.5  66.0
+B/16 LP   97.0  88.0     69.5  61.0     85.0  71.5
+re-render check at l2 = 1.35: argmax differs from logged prediction in 2 of 1800 renders {('ResNet50-GTSRB', 'flat'): 0, ('ResNet50-GTSRB', 'flat->90'): 0, ('ResNet50-GTSRB', 'aware 90'): 0, ('CLIP-B32-LP', 'flat'): 0, ('CLIP-B32-LP', 'flat->90'): 2, ('CLIP-B32-LP', 'aware 90'): 0, ('CLIP-B16-LP', 'flat'): 0, ('CLIP-B16-LP', 'flat->90'): 0, ('CLIP-B16-LP', 'aware 90'): 0}
+note: l2 = 1.0 here only re-scores patches optimised at l2 = 1.35 (no re-optimisation), so it is a lower bound
+
+=== 2b. L = 100 clipping at l2 = 1.35, all saved Exp 3 patches (flat + aware, both r_max, all models) ===
+patches: 4800; with >=1 clipped ink pixel: 21.8%; >50% of ink clipped: 15.6%; 100% clipped: 10.4%; mean clipped share of ink pixels: 15.6%
+model           r_max
+CLIP-B16-LP     3.0      10% patches >50% clipped
+                5.0      15% patches >50% clipped
+CLIP-B32-LP     3.0      13% patches >50% clipped
+                5.0      11% patches >50% clipped
+ResNet50-GTSRB  3.0      20% patches >50% clipped
+                5.0      23% patches >50% clipped
+
+=== 3. grids ===
+r<=3 B/32 cases (flat ok, transfer fails, aware ok): 28 images; 12 with a real mask and no >50%-off patch; 8 with every shown patch <= 10% off-sign; picked [1054, 2972, 4180, 10796, 7462, 7621]
+r<=5 overview images (seeded random, one per sign shape, no fallback): [11867, 3235, 732, 7285, 10796, 6061]

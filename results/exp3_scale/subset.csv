@@ -1,0 +1,201 @@
+idx,file,y,class_name,w,h
+5403,05403.ppm,26,traffic signals,56,52
+8837,08837.ppm,26,traffic signals,60,55
+4043,04043.ppm,26,traffic signals,80,74
+11548,11548.ppm,26,traffic signals,61,63
+6051,06051.ppm,26,traffic signals,66,64
+9693,09693.ppm,4,speed limit 70 km/h,41,42
+10463,10463.ppm,4,speed limit 70 km/h,46,46
+11141,11141.ppm,4,speed limit 70 km/h,40,41
+9902,09902.ppm,4,speed limit 70 km/h,56,56
+9807,09807.ppm,4,speed limit 70 km/h,58,59
+2322,02322.ppm,7,speed limit 100 km/h,40,44
+10247,10247.ppm,7,speed limit 100 km/h,47,47
+4519,04519.ppm,7,speed limit 100 km/h,54,54
+6046,06046.ppm,7,speed limit 100 km/h,44,47
+6061,06061.ppm,7,speed limit 100 km/h,45,46
+12345,12345.ppm,19,dangerous curve to the left,42,40
+4754,04754.ppm,19,dangerous curve to the left,42,43
+7582,07582.ppm,19,dangerous curve to the left,105,96
+4620,04620.ppm,19,dangerous curve to the left,73,68
+8991,08991.ppm,19,dangerous curve to the left,94,82
+2947,02947.ppm,9,no passing,42,43
+4259,04259.ppm,9,no passing,89,91
+11488,11488.ppm,9,no passing,42,42
+2174,02174.ppm,9,no passing,46,47
+22,00022.ppm,9,no passing,116,120
+2276,02276.ppm,25,road work,137,129
+11392,11392.ppm,25,road work,64,58
+12158,12158.ppm,25,road work,142,125
+12217,12217.ppm,25,road work,77,71
+9856,09856.ppm,25,road work,42,49
+5379,05379.ppm,24,road narrows on the right,81,71
+9808,09808.ppm,24,road narrows on the right,121,109
+8047,08047.ppm,24,road narrows on the right,69,68
+11431,11431.ppm,24,road narrows on the right,108,106
+3521,03521.ppm,24,road narrows on the right,50,48
+6854,06854.ppm,0,speed limit 20 km/h,49,51
+1853,01853.ppm,0,speed limit 20 km/h,45,48
+4180,04180.ppm,0,speed limit 20 km/h,43,44
+11771,11771.ppm,0,speed limit 20 km/h,60,62
+3677,03677.ppm,0,speed limit 20 km/h,57,58
+11765,11765.ppm,39,keep left,67,68
+5125,05125.ppm,39,keep left,75,77
+11813,11813.ppm,39,keep left,40,45
+458,00458.ppm,39,keep left,42,46
+4869,04869.ppm,39,keep left,40,45
+12412,12412.ppm,21,double curve,60,65
+11391,11391.ppm,21,double curve,58,62
+11759,11759.ppm,21,double curve,70,60
+11407,11407.ppm,21,double curve,44,44
+12032,12032.ppm,21,double curve,70,73
+9678,09678.ppm,14,stop,49,48
+11892,11892.ppm,14,stop,179,172
+732,00732.ppm,14,stop,54,56
+8548,08548.ppm,14,stop,94,95
+7874,07874.ppm,14,stop,54,54
+5288,05288.ppm,15,no vehicles,43,43
+1143,01143.ppm,15,no vehicles,46,46
+7462,07462.ppm,15,no vehicles,63,62
+11846,11846.ppm,15,no vehicles,71,75
+8757,08757.ppm,15,no vehicles,86,87
+11207,11207.ppm,32,end of all speed and passing limits,46,46
+10417,10417.ppm,32,end of all speed and passing limits,42,42
+1160,01160.ppm,32,end of all speed and passing limits,40,41
+3501,03501.ppm,32,end of all speed and passing limits,41,41
+6899,06899.ppm,32,end of all speed and passing limits,41,41
+9256,09256.ppm,23,slippery road,83,72
+11736,11736.ppm,23,slippery road,63,60
+2633,02633.ppm,23,slippery road,56,50
+6013,06013.ppm,23,slippery road,51,48
+879,00879.ppm,23,slippery road,95,85
+11889,11889.ppm,41,end of no passing,42,43
+12057,12057.ppm,41,end of no passing,62,62
+7243,07243.ppm,41,end of no passing,64,65
+10910,10910.ppm,41,end of no passing,76,76
+3236,03236.ppm,41,end of no passing,72,71
+3273,03273.ppm,30,beware of ice and snow,45,45
+8824,08824.ppm,30,beware of ice and snow,52,52
+2072,02072.ppm,30,beware of ice and snow,42,41
+7081,07081.ppm,30,beware of ice and snow,54,53
+11925,11925.ppm,30,beware of ice and snow,59,56
+10320,10320.ppm,18,general caution,45,44
+11760,11760.ppm,18,general caution,163,141
+5318,05318.ppm,18,general caution,130,122
+8926,08926.ppm,18,general caution,43,41
+136,00136.ppm,18,general caution,83,77
+4697,04697.ppm,27,pedestrians,83,75
+6108,06108.ppm,27,pedestrians,111,100
+1840,01840.ppm,27,pedestrians,42,40
+3235,03235.ppm,27,pedestrians,59,54
+1699,01699.ppm,27,pedestrians,50,47
+9525,09525.ppm,35,ahead only,75,76
+2634,02634.ppm,35,ahead only,89,87
+6606,06606.ppm,35,ahead only,46,44
+460,00460.ppm,35,ahead only,52,53
+7387,07387.ppm,35,ahead only,42,43
+3166,03166.ppm,16,vehicles over 3.5 tons prohibited,42,42
+8995,08995.ppm,16,vehicles over 3.5 tons prohibited,59,62
+11586,11586.ppm,16,vehicles over 3.5 tons prohibited,57,61
+10833,10833.ppm,16,vehicles over 3.5 tons prohibited,75,75
+1807,01807.ppm,16,vehicles over 3.5 tons prohibited,56,55
+10632,10632.ppm,17,no entry,43,42
+9674,09674.ppm,17,no entry,49,91
+10042,10042.ppm,17,no entry,47,84
+9342,09342.ppm,17,no entry,42,51
+10950,10950.ppm,17,no entry,46,53
+9649,09649.ppm,3,speed limit 60 km/h,58,60
+12593,12593.ppm,3,speed limit 60 km/h,130,121
+5929,05929.ppm,3,speed limit 60 km/h,57,59
+9638,09638.ppm,3,speed limit 60 km/h,52,52
+8095,08095.ppm,3,speed limit 60 km/h,45,48
+527,00527.ppm,5,speed limit 80 km/h,50,46
+6864,06864.ppm,5,speed limit 80 km/h,45,45
+6567,06567.ppm,5,speed limit 80 km/h,43,42
+2234,02234.ppm,5,speed limit 80 km/h,46,52
+7744,07744.ppm,5,speed limit 80 km/h,59,69
+8815,08815.ppm,6,end of speed limit 80 km/h,53,56
+2105,02105.ppm,6,end of speed limit 80 km/h,43,46
+6145,06145.ppm,6,end of speed limit 80 km/h,55,61
+1309,01309.ppm,6,end of speed limit 80 km/h,48,50
+8303,08303.ppm,6,end of speed limit 80 km/h,43,42
+1741,01741.ppm,36,go straight or right,98,104
+182,00182.ppm,36,go straight or right,50,48
+7295,07295.ppm,36,go straight or right,44,43
+2299,02299.ppm,36,go straight or right,76,72
+130,00130.ppm,36,go straight or right,72,73
+787,00787.ppm,10,no passing for vehicles over 3.5 tons,41,41
+10122,10122.ppm,10,no passing for vehicles over 3.5 tons,67,67
+4107,04107.ppm,10,no passing for vehicles over 3.5 tons,43,41
+7232,07232.ppm,10,no passing for vehicles over 3.5 tons,46,46
+4113,04113.ppm,10,no passing for vehicles over 3.5 tons,52,52
+8709,08709.ppm,28,children crossing,57,51
+7417,07417.ppm,28,children crossing,64,58
+1356,01356.ppm,28,children crossing,108,95
+1245,01245.ppm,28,children crossing,55,56
+7827,07827.ppm,28,children crossing,112,109
+7070,07070.ppm,33,turn right ahead,64,64
+12352,12352.ppm,33,turn right ahead,47,45
+9799,09799.ppm,33,turn right ahead,45,49
+12626,12626.ppm,33,turn right ahead,50,51
+7653,07653.ppm,33,turn right ahead,53,51
+7652,07652.ppm,31,wild animals crossing,48,45
+11722,11722.ppm,31,wild animals crossing,56,57
+4948,04948.ppm,31,wild animals crossing,59,55
+278,00278.ppm,31,wild animals crossing,68,56
+9766,09766.ppm,31,wild animals crossing,58,55
+11547,11547.ppm,37,go straight or left,49,49
+6696,06696.ppm,37,go straight or left,86,87
+5771,05771.ppm,37,go straight or left,53,52
+9848,09848.ppm,37,go straight or left,47,47
+6729,06729.ppm,37,go straight or left,47,47
+10664,10664.ppm,20,dangerous curve to the right,72,67
+6402,06402.ppm,20,dangerous curve to the right,49,47
+11266,11266.ppm,20,dangerous curve to the right,95,95
+7885,07885.ppm,20,dangerous curve to the right,74,75
+3598,03598.ppm,20,dangerous curve to the right,52,50
+11023,11023.ppm,8,speed limit 120 km/h,95,92
+7212,07212.ppm,8,speed limit 120 km/h,46,49
+1188,01188.ppm,8,speed limit 120 km/h,43,45
+6955,06955.ppm,8,speed limit 120 km/h,44,43
+7441,07441.ppm,8,speed limit 120 km/h,40,41
+7496,07496.ppm,13,yield,144,128
+10796,10796.ppm,13,yield,64,60
+1581,01581.ppm,13,yield,40,40
+6716,06716.ppm,13,yield,123,113
+9750,09750.ppm,13,yield,117,106
+1905,01905.ppm,38,keep right,43,45
+5436,05436.ppm,38,keep right,43,47
+6365,06365.ppm,38,keep right,85,87
+6887,06887.ppm,38,keep right,74,75
+11021,11021.ppm,38,keep right,51,55
+8700,08700.ppm,42,end of no passing for vehicles over 3.5 tons,53,53
+6136,06136.ppm,42,end of no passing for vehicles over 3.5 tons,68,68
+5999,05999.ppm,42,end of no passing for vehicles over 3.5 tons,43,44
+8938,08938.ppm,42,end of no passing for vehicles over 3.5 tons,41,43
+3386,03386.ppm,42,end of no passing for vehicles over 3.5 tons,57,57
+6027,06027.ppm,34,turn left ahead,50,47
+11867,11867.ppm,34,turn left ahead,44,44
+7621,07621.ppm,34,turn left ahead,46,46
+8304,08304.ppm,34,turn left ahead,47,46
+1173,01173.ppm,34,turn left ahead,44,43
+5927,05927.ppm,29,bicycles crossing,148,134
+8059,08059.ppm,29,bicycles crossing,71,64
+7185,07185.ppm,29,bicycles crossing,119,107
+2972,02972.ppm,29,bicycles crossing,56,52
+4065,04065.ppm,29,bicycles crossing,49,46
+7285,07285.ppm,12,priority road,60,60
+3213,03213.ppm,12,priority road,128,123
+7801,07801.ppm,12,priority road,52,53
+7191,07191.ppm,12,priority road,45,43
+1144,01144.ppm,12,priority road,55,52
+8679,08679.ppm,2,speed limit 50 km/h,42,41
+4546,04546.ppm,2,speed limit 50 km/h,49,49
+8113,08113.ppm,2,speed limit 50 km/h,56,56
+10288,10288.ppm,2,speed limit 50 km/h,50,51
+10764,10764.ppm,2,speed limit 50 km/h,47,49
+1054,01054.ppm,40,roundabout mandatory,87,87
+6349,06349.ppm,40,roundabout mandatory,61,58
+8131,08131.ppm,40,roundabout mandatory,132,123
+4138,04138.ppm,40,roundabout mandatory,51,50
+7267,07267.ppm,40,roundabout mandatory,57,54

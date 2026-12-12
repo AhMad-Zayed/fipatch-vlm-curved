@@ -1,0 +1,41 @@
+class_id,class_name,selected,filled,scanned,of,eligible_size,correct_ResNet50-GTSRB,correct_CLIP-B32-LP,correct_CLIP-B16-LP
+26,traffic signals,5,True,7,180,6,6,5,6
+4,speed limit 70 km/h,5,True,13,660,6,5,5,5
+7,speed limit 100 km/h,5,True,10,450,5,5,5,5
+19,dangerous curve to the left,5,True,8,60,6,6,6,5
+9,no passing,5,True,7,480,5,5,5,5
+25,road work,5,True,6,480,5,5,5,5
+24,road narrows on the right,5,True,10,90,8,8,6,6
+0,speed limit 20 km/h,5,True,13,60,5,5,5,5
+39,keep left,5,True,13,90,11,10,7,6
+21,double curve,5,True,8,90,6,6,6,5
+14,stop,5,True,6,270,5,5,5,5
+15,no vehicles,5,True,8,210,5,5,5,5
+32,end of all speed and passing limits,5,True,22,60,9,9,9,5
+23,slippery road,5,True,8,150,8,8,5,8
+41,end of no passing,5,True,10,60,6,6,6,5
+30,beware of ice and snow,5,True,23,150,10,10,7,6
+18,general caution,5,True,12,390,9,8,6,6
+27,pedestrians,5,True,20,60,14,5,9,14
+35,ahead only,5,True,8,390,6,6,5,5
+16,vehicles over 3.5 tons prohibited,5,True,9,150,7,7,5,7
+17,no entry,5,True,80,360,5,5,5,5
+3,speed limit 60 km/h,5,True,15,450,7,7,5,6
+5,speed limit 80 km/h,5,True,13,630,6,6,5,6
+6,end of speed limit 80 km/h,5,True,19,150,5,5,5,5
+36,go straight or right,5,True,9,120,7,7,5,6
+10,no passing for vehicles over 3.5 tons,5,True,11,660,5,5,5,5
+28,children crossing,5,True,5,150,5,5,5,5
+33,turn right ahead,5,True,7,210,5,5,5,5
+31,wild animals crossing,5,True,7,270,5,5,5,5
+37,go straight or left,5,True,8,60,6,6,5,6
+20,dangerous curve to the right,5,True,10,90,8,8,5,6
+8,speed limit 120 km/h,5,True,8,450,5,5,5,5
+13,yield,5,True,12,720,5,5,5,5
+38,keep right,5,True,14,690,5,5,5,5
+42,end of no passing for vehicles over 3.5 tons,5,True,26,90,8,8,6,7
+34,turn left ahead,5,True,15,120,5,5,5,5
+29,bicycles crossing,5,True,8,90,6,6,6,5
+12,priority road,5,True,9,690,6,5,5,6
+2,speed limit 50 km/h,5,True,8,750,5,5,5,5
+40,roundabout mandatory,5,True,8,90,5,5,5,5

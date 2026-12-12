@@ -1,0 +1,16 @@
+class_id,class_name,selected,filled,scanned,of,eligible_size,correct_ResNet50-GTSRB,correct_CLIP-ViT-B/32
+14,stop,5,True,8,270,5,5,5
+1,speed limit 30 km/h,5,True,50,720,30,30,5
+2,speed limit 50 km/h,5,True,12,750,5,5,5
+17,no entry,5,True,152,360,14,14,5
+33,turn right ahead,5,True,99,210,53,53,5
+38,keep right,5,True,83,690,42,42,5
+13,yield,5,True,8,720,6,6,5
+18,general caution,5,True,60,390,30,29,5
+25,road work,4,False,480,480,386,383,4
+12,priority road,0,False,690,690,454,448,0
+35,ahead only,0,False,390,390,212,205,0
+4,speed limit 70 km/h,5,True,14,660,5,5,5
+11,right-of-way at the next intersection,0,False,420,420,327,309,0
+40,roundabout mandatory,2,False,90,90,60,60,2
+3,speed limit 60 km/h,5,True,27,450,13,13,5

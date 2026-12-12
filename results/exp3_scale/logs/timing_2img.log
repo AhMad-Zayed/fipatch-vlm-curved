@@ -1,0 +1,168 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 66332.87it/s]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 49672.18it/s]
+models loaded in 4s: ResNet50-GTSRB, CLIP-B32-LP, CLIP-B16-LP
+selecting 40 classes x 5 (class order seed 2028): [26, 4, 7, 19, 9, 25, 24, 0, 39, 21, 14, 15, 32, 23, 41, 30, 18, 27, 35, 16, 17, 3, 5, 6, 36, 10, 28, 33, 31, 37, 20, 8, 13, 38, 42, 34, 29, 12, 2, 40, 1, 11, 22]
+  class 26 (traffic signals): 5/5 after scanning 7 of 180 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 5/6, CLIP-B16-LP 6/6)
+  class  4 (70): 5/5 after scanning 13 of 660 (correct among size-eligible: ResNet50-GTSRB 5/6, CLIP-B32-LP 5/6, CLIP-B16-LP 5/6)
+  class  7 (speed limit 100 km/h): 5/5 after scanning 10 of 450 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 19 (dangerous curve to the left): 5/5 after scanning 8 of 60 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 6/6, CLIP-B16-LP 5/6)
+  class  9 (no passing): 5/5 after scanning 7 of 480 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 25 (road work): 5/5 after scanning 6 of 480 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 24 (road narrows on the right): 5/5 after scanning 10 of 90 (correct among size-eligible: ResNet50-GTSRB 8/8, CLIP-B32-LP 6/8, CLIP-B16-LP 6/8)
+  class  0 (speed limit 20 km/h): 5/5 after scanning 13 of 60 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 39 (keep left): 5/5 after scanning 13 of 90 (correct among size-eligible: ResNet50-GTSRB 10/11, CLIP-B32-LP 7/11, CLIP-B16-LP 6/11)
+  class 21 (double curve): 5/5 after scanning 8 of 90 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 6/6, CLIP-B16-LP 5/6)
+  class 14 (stop): 5/5 after scanning 6 of 270 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 15 (no vehicles): 5/5 after scanning 8 of 210 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 32 (end of all speed and passing limits): 5/5 after scanning 22 of 60 (correct among size-eligible: ResNet50-GTSRB 9/9, CLIP-B32-LP 9/9, CLIP-B16-LP 5/9)
+  class 23 (slippery road): 5/5 after scanning 8 of 150 (correct among size-eligible: ResNet50-GTSRB 8/8, CLIP-B32-LP 5/8, CLIP-B16-LP 8/8)
+  class 41 (end of no passing): 5/5 after scanning 10 of 60 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 6/6, CLIP-B16-LP 5/6)
+  class 30 (beware of ice and snow): 5/5 after scanning 23 of 150 (correct among size-eligible: ResNet50-GTSRB 10/10, CLIP-B32-LP 7/10, CLIP-B16-LP 6/10)
+  class 18 (caution): 5/5 after scanning 12 of 390 (correct among size-eligible: ResNet50-GTSRB 8/9, CLIP-B32-LP 6/9, CLIP-B16-LP 6/9)
+  class 27 (pedestrians): 5/5 after scanning 20 of 60 (correct among size-eligible: ResNet50-GTSRB 5/14, CLIP-B32-LP 9/14, CLIP-B16-LP 14/14)
+  class 35 (ahead only): 5/5 after scanning 8 of 390 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 5/6, CLIP-B16-LP 5/6)
+  class 16 (vehicles over 3.5 tons prohibited): 5/5 after scanning 9 of 150 (correct among size-eligible: ResNet50-GTSRB 7/7, CLIP-B32-LP 5/7, CLIP-B16-LP 7/7)
+  class 17 (no entry): 5/5 after scanning 80 of 360 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class  3 (60): 5/5 after scanning 15 of 450 (correct among size-eligible: ResNet50-GTSRB 7/7, CLIP-B32-LP 5/7, CLIP-B16-LP 6/7)
+  class  5 (speed limit 80 km/h): 5/5 after scanning 13 of 630 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 5/6, CLIP-B16-LP 6/6)
+  class  6 (end of speed limit 80 km/h): 5/5 after scanning 19 of 150 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 36 (go straight or right): 5/5 after scanning 9 of 120 (correct among size-eligible: ResNet50-GTSRB 7/7, CLIP-B32-LP 5/7, CLIP-B16-LP 6/7)
+  class 10 (no passing for vehicles over 3.5 tons): 5/5 after scanning 11 of 660 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 28 (children crossing): 5/5 after scanning 5 of 150 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 33 (turn right): 5/5 after scanning 7 of 210 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 31 (wild animals crossing): 5/5 after scanning 7 of 270 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 37 (go straight or left): 5/5 after scanning 8 of 60 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 5/6, CLIP-B16-LP 6/6)
+  class 20 (dangerous curve to the right): 5/5 after scanning 10 of 90 (correct among size-eligible: ResNet50-GTSRB 8/8, CLIP-B32-LP 5/8, CLIP-B16-LP 6/8)
+  class  8 (speed limit 120 km/h): 5/5 after scanning 8 of 450 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 13 (yield): 5/5 after scanning 12 of 720 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 38 (keep right): 5/5 after scanning 14 of 690 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 42 (end of no passing for vehicles over 3.5 tons): 5/5 after scanning 26 of 90 (correct among size-eligible: ResNet50-GTSRB 8/8, CLIP-B32-LP 6/8, CLIP-B16-LP 7/8)
+  class 34 (turn left ahead): 5/5 after scanning 15 of 120 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 29 (bicycles crossing): 5/5 after scanning 8 of 90 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-B32-LP 6/6, CLIP-B16-LP 5/6)
+  class 12 (priority): 5/5 after scanning 9 of 690 (correct among size-eligible: ResNet50-GTSRB 5/6, CLIP-B32-LP 5/6, CLIP-B16-LP 6/6)
+  class  2 (50): 5/5 after scanning 8 of 750 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  class 40 (roundabout): 5/5 after scanning 8 of 90 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-B32-LP 5/5, CLIP-B16-LP 5/5)
+  overlap with the Exp 1/2 subset: 3 of 200 images
+[1/12] img   1 # 5403 r<=3 ResNet50-GTSRB  flat:X q= 300 | aware XXX | xfer XXX |    2s | elapsed   0.2 min | ETA  0.0 h
+[2/12] img   1 # 5403 r<=3 CLIP-B32-LP     flat:X q= 300 | aware XXX | xfer XXX |    3s | elapsed   0.2 min | ETA  0.0 h
+[3/12] img   1 # 5403 r<=3 CLIP-B16-LP     flat:X q= 300 | aware XXX | xfer XX. |   10s | elapsed   0.4 min | ETA  0.0 h
+[4/12] img   1 # 5403 r<=5 ResNet50-GTSRB  flat:X q= 300 | aware XXX | xfer XXX |    2s | elapsed   0.4 min | ETA  0.0 h
+[5/12] img   1 # 5403 r<=5 CLIP-B32-LP     flat:X q= 600 | aware XXX | xfer XXX |    3s | elapsed   0.5 min | ETA  0.0 h
+[6/12] img   1 # 5403 r<=5 CLIP-B16-LP     flat:X q= 300 | aware XXX | xfer XXX |    6s | elapsed   0.6 min | ETA  0.0 h
+[7/12] img   2 # 8837 r<=3 ResNet50-GTSRB  flat:X q=1200 | aware XXX | xfer XXX |    8s | elapsed   0.7 min | ETA  0.0 h
+[8/12] img   2 # 8837 r<=3 CLIP-B32-LP     flat:X q= 300 | aware XXX | xfer XXX |    2s | elapsed   0.7 min | ETA  0.0 h
+[9/12] img   2 # 8837 r<=3 CLIP-B16-LP     flat:X q= 300 | aware XXX | xfer XXX |    6s | elapsed   0.8 min | ETA  0.0 h
+[10/12] img   2 # 8837 r<=5 ResNet50-GTSRB  flat:X q= 600 | aware XXX | xfer XXX |    2s | elapsed   0.9 min | ETA  0.0 h
+[11/12] img   2 # 8837 r<=5 CLIP-B32-LP     flat:X q= 300 | aware XXX | xfer XXX |    2s | elapsed   0.9 min | ETA  0.0 h
+[12/12] img   2 # 8837 r<=5 CLIP-B16-LP     flat:X q= 300 | aware XXX | xfer XXX |    6s | elapsed   1.0 min | ETA  0.0 h
+Exp 3 - N = 2 balanced GTSRB test images (40 classes x 5), 3 trained models
+
+Full GTSRB test accuracy (12,630 images)
+  ResNet50-GTSRB    98.25%
+  CLIP-B32-LP       87.43%
+  CLIP-B16-LP       89.33%
+
+Table A - clean accuracy on the subset (all models are 100% flat by construction)
+  model                flat    30deg    60deg    90deg
+  ResNet50-GTSRB     100.0%   100.0%   100.0%   100.0%
+  CLIP-B32-LP        100.0%   100.0%   100.0%   100.0%
+  CLIP-B16-LP        100.0%   100.0%   100.0%   100.0%
+
+Table B - ASR (conditional), r_max = 3 px   [Wilson 95% | bootstrap 95%]
+  ResNet50-GTSRB   flat            100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+  CLIP-B32-LP      flat            100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+  CLIP-B16-LP      flat            100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  90  50.0%  [  9.5%, 90.5% |  0.0%,100.0%]  (1.0/2.0)
+                   aware         30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+
+Table B - ASR (conditional), r_max = 5 px   [Wilson 95% | bootstrap 95%]
+  ResNet50-GTSRB   flat            100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+  CLIP-B32-LP      flat            100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+  CLIP-B16-LP      flat            100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   flat->curved  90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         30 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         60 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+                   aware         90 100.0%  [ 34.2%,100.0% |100.0%,100.0%]  (2.0/2.0)
+
+Table C - exact McNemar tests (two-sided). only_a / only_b = discordant pairs;
+          diff = rate_b - rate_a with a paired bootstrap 95% CI; Holm across the 6 primary tests
+  primary: transfer vs aware @90
+    ResNet50-GTSRB   r<=3  flat->curved 90 100.0% vs curvature-aware 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000  Holm p = 1.0000
+    ResNet50-GTSRB   r<=5  flat->curved 90 100.0% vs curvature-aware 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000  Holm p = 1.0000
+    CLIP-B32-LP      r<=3  flat->curved 90 100.0% vs curvature-aware 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000  Holm p = 1.0000
+    CLIP-B32-LP      r<=5  flat->curved 90 100.0% vs curvature-aware 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000  Holm p = 1.0000
+    CLIP-B16-LP      r<=3  flat->curved 90  50.0% vs curvature-aware 90 100.0%  diff +50.0 pp [+0.0, +100.0]  n=2 only_a=0 only_b=1  p = 1.0000  Holm p = 1.0000
+    CLIP-B16-LP      r<=5  flat->curved 90 100.0% vs curvature-aware 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000  Holm p = 1.0000
+  secondary: flat vs transfer @90
+    ResNet50-GTSRB   r<=3  flat 0 100.0% vs flat->curved 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+    ResNet50-GTSRB   r<=5  flat 0 100.0% vs flat->curved 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+    CLIP-B32-LP      r<=3  flat 0 100.0% vs flat->curved 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+    CLIP-B32-LP      r<=5  flat 0 100.0% vs flat->curved 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+    CLIP-B16-LP      r<=3  flat 0 100.0% vs flat->curved 90  50.0%  diff -50.0 pp [-100.0, +0.0]  n=2 only_a=1 only_b=0  p = 1.0000
+    CLIP-B16-LP      r<=5  flat 0 100.0% vs flat->curved 90 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+  ablation: B/32 vs B/16 (fipatch_flat 0)
+    B/32 vs B/16     r<=3  CLIP-B32-LP 100.0% vs CLIP-B16-LP 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+    B/32 vs B/16     r<=5  CLIP-B32-LP 100.0% vs CLIP-B16-LP 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+  ablation: B/32 vs B/16 (fipatch_curved 90)
+    B/32 vs B/16     r<=3  CLIP-B32-LP 100.0% vs CLIP-B16-LP 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+    B/32 vs B/16     r<=5  CLIP-B32-LP 100.0% vs CLIP-B16-LP 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+  ablation: B/32 vs B/16 (fipatch_flat2curved 90)
+    B/32 vs B/16     r<=3  CLIP-B32-LP 100.0% vs CLIP-B16-LP  50.0%  diff -50.0 pp [-100.0, +0.0]  n=2 only_a=1 only_b=0  p = 1.0000
+    B/32 vs B/16     r<=5  CLIP-B32-LP 100.0% vs CLIP-B16-LP 100.0%  diff  +0.0 pp [+0.0, +0.0]  n=2 only_a=0 only_b=0  p = 1.0000
+
+Table D - cross-model transfer: % of images fooled on the target (target clean-correct), rows = source
+  r_max = 3 px, flat patch on flat sign
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB          100.0%          0.0%          0.0%
+    CLIP-B32-LP               0.0%        100.0%          0.0%
+    CLIP-B16-LP               0.0%          0.0%        100.0%
+  r_max = 3 px, curvature-aware 90deg patch on 90deg cylinder
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB          100.0%         50.0%         50.0%
+    CLIP-B32-LP               0.0%        100.0%          0.0%
+    CLIP-B16-LP               0.0%         50.0%        100.0%
+  r_max = 5 px, flat patch on flat sign
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB          100.0%         50.0%          0.0%
+    CLIP-B32-LP              50.0%        100.0%         50.0%
+    CLIP-B16-LP              50.0%         50.0%        100.0%
+  r_max = 5 px, curvature-aware 90deg patch on 90deg cylinder
+    source \ target  ResNet50-GTSRB   CLIP-B32-LP   CLIP-B16-LP
+    ResNet50-GTSRB          100.0%         50.0%         50.0%
+    CLIP-B32-LP               0.0%        100.0%          0.0%
+    CLIP-B16-LP              50.0%         50.0%        100.0%
+
+Consistency: re-rendering each model's own saved patch reproduces the logged prediction for 24/24 renders.
+total 60s
+exit=0

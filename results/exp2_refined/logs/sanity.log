@@ -1,0 +1,53 @@
+models loaded in 4s: ResNet50-GTSRB, CLIP-LP, CLIP-ZS
+  clean flat on subset: ResNet50-GTSRB  5/5 correct
+  clean flat on subset: CLIP-LP         5/5 correct
+  clean flat on subset: CLIP-ZS         5/5 correct
+[1/15] r<=15 #  686       stop ResNet50-GTSRB  flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.2 min
+[2/15] r<=15 #  686       stop CLIP-LP         flat:X q= 300 r= 9.3 | aware XXXXX | xfer XXXXX |    4s | elapsed   0.2 min
+[3/15] r<=15 #  686       stop CLIP-ZS         flat:X q= 300 r= 9.4 | aware XXXXX | xfer XXXXX |    4s | elapsed   0.3 min
+[4/15] r<=15 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 7.6 | aware XXXXX | xfer XXXXX |    4s | elapsed   0.4 min
+[5/15] r<=15 # 9505         30 CLIP-LP         flat:X q= 300 r=10.3 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.4 min
+[6/15] r<=15 # 9505         30 CLIP-ZS         flat:X q= 300 r=13.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.5 min
+[7/15] r<=15 # 6371   no entry ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.6 min
+[8/15] r<=15 # 6371   no entry CLIP-LP         flat:X q= 300 r=10.9 | aware XXXXX | xfer XXXXX |    6s | elapsed   0.7 min
+[9/15] r<=15 # 6371   no entry CLIP-ZS         flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.8 min
+[10/15] r<=15 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r=12.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.9 min
+[11/15] r<=15 # 3718 turn right CLIP-LP         flat:X q= 300 r= 8.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.0 min
+[12/15] r<=15 # 3718 turn right CLIP-ZS         flat:X q= 300 r=12.7 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.0 min
+[13/15] r<=15 #11102      yield ResNet50-GTSRB  flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   1.1 min
+[14/15] r<=15 #11102      yield CLIP-LP         flat:X q= 300 r=12.3 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.2 min
+[15/15] r<=15 #11102      yield CLIP-ZS         flat:X q= 300 r=12.7 | aware XXXXX | xfer XXXXX |    4s | elapsed   1.3 min
+Table 1 - Clean baseline on the fixed 50-image subset (selected in Exp 1 with ResNet50 + CLIP-ZS)
+model                      flat          15deg          30deg          45deg          60deg          90deg
+ResNet50-GTSRB    100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00
+CLIP-LP           100% p_y=0.99  100% p_y=0.99  100% p_y=0.99  100% p_y=0.99  100% p_y=0.98  100% p_y=0.97
+CLIP-ZS           100% p_y=0.25   80% p_y=0.24   60% p_y=0.23   60% p_y=0.24   60% p_y=0.25   40% p_y=0.25
+  (accuracy, mean softmax probability of the true class)
+
+Table 2 - ASR (Eq. 13, conditional) at r_max = 15 px  [headline]
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)           100%   100%   100%   100%   100%   100%   10.4
+ResNet50-GTSRB   flat->curved (transfer)   100%   100%   100%   100%   100%   100%   11.1
+CLIP-LP          curved (aware)           100%   100%   100%   100%   100%   100%   12.1
+CLIP-LP          flat->curved (transfer)   100%   100%   100%   100%   100%   100%   10.3
+CLIP-ZS          curved (aware)           100%   100%   100%   100%   100%   100%   12.6
+CLIP-ZS          flat->curved (transfer)   100%   100%   100%   100%   100%   100%   12.0
+
+Table 3 - Radius sweep: ASR (conditional) vs r_max
+model            condition                      r<=15
+ResNet50-GTSRB   flat                            100%
+ResNet50-GTSRB   curved aware 45deg              100%
+ResNet50-GTSRB   curved aware 90deg              100%
+ResNet50-GTSRB   flat->curved 45deg              100%
+ResNet50-GTSRB   flat->curved 90deg              100%
+CLIP-LP          flat                            100%
+CLIP-LP          curved aware 45deg              100%
+CLIP-LP          curved aware 90deg              100%
+CLIP-LP          flat->curved 45deg              100%
+CLIP-LP          flat->curved 90deg              100%
+CLIP-ZS          flat                            100%
+CLIP-ZS          curved aware 45deg              100%
+CLIP-ZS          curved aware 90deg              100%
+CLIP-ZS          flat->curved 45deg              100%
+CLIP-ZS          flat->curved 90deg              100%
+total 76s

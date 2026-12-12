@@ -1,0 +1,42 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset (downloaded by torchvision, see README "Reproduce")
+data/
+
+# Model weights: large binaries, recreated with fixed seeds (metadata JSONs stay tracked)
+*.pt
+*.pth
+*.ckpt
+
+# The paper itself is not redistributed (copyright of its authors); SPEC_NOTES.md is ours
+paper/paper.pdf
+paper/paper.txt
+
+# Run scratch: crash-recovery snapshots, temp files from atomic writes, repair backups
+results/**/partial/
+results/**/progress/
+*.tmp
+*.bak-*
+
+# Bulky, regenerable outputs (keeps the tracked files at ~38 MB; see docs/methodology_and_files.md, "Output files").
+# Tracked: all CSVs, tables/stats text, run configs, logs, fig_*.png, grid_overview_*.png and
+# grid_render_exp1_vs_exp2.png. Excluded here, recreated by the commands in README "Reproduce":
+results/**/per_image/
+results/**/sanity/visuals/
+results/**/raw/
+results/**/visuals/*.pdf
+results/**/visuals/grid_radius_*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Self-test preview (an r = 8 yellow test disc at alpha 0.8 and l2 = 1.35, saturated to L = 100):
+# a renderer sanity check, not a representative attack. Recreated by `python -m src.selftest`.
+results/visuals/selftest_preview.png

@@ -1,0 +1,79 @@
+{
+  "experiment": "exp2_refined",
+  "mode": "sanity",
+  "base_seed": 2025,
+  "pso": {
+    "n_particles": 10,
+    "n_iters": 30,
+    "n_restarts": 5,
+    "w": 0.7,
+    "c1": 1.5,
+    "c2": 1.5,
+    "r_min": 1.0,
+    "r_max": 15.0,
+    "alpha_min": 0.7,
+    "alpha_max": 0.9,
+    "lam": 0.05,
+    "vmax_frac": 0.2
+  },
+  "r_max_values": [
+    15.0
+  ],
+  "fluorescence": {
+    "l1": 1.0,
+    "l2": 1.35
+  },
+  "arcs": [
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    90.0
+  ],
+  "subset_source": "results\\exp1_initial\\sanity\\subset.csv",
+  "n_images": 5,
+  "renderer": "curved_warp.CurvedScene (constant border = mean 1-px frame colour; L = clip(L(B_w) * G_w * cos t))",
+  "models": {
+    "ResNet50-GTSRB": {
+      "arch": "resnet50, conv1 3x3/1, no maxpool, ImageNet-1k V2 init",
+      "input": "224->32 area",
+      "epochs": 15,
+      "batch_size": 256,
+      "lr": 0.05,
+      "seed": 0,
+      "val_frac": 0.1,
+      "n_train": 23976,
+      "n_val": 2664,
+      "final_val_acc": 1.0,
+      "test_acc_full_12630": 0.9825019794140935,
+      "train_seconds": 580.8,
+      "torch": "2.6.0+cu124"
+    },
+    "CLIP-LP": {
+      "model_id": "openai/clip-vit-base-patch32",
+      "commit": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "head": "nn.Linear(512, 43)",
+      "features": "CLIP ViT-B/32 image embeddings (512-d, L2-normalised, standardised with train mean/std)",
+      "optimizer": "AdamW lr=0.001 wd=0.0001, cosine schedule",
+      "epochs": 100,
+      "batch_size": 512,
+      "seed": 0,
+      "val_frac": 0.1,
+      "n_train": 23976,
+      "n_val": 2664,
+      "final_val_acc": 0.9778528809547424,
+      "test_acc_full_12630": 0.8742676377296448,
+      "zero_shot_test_acc_full_12630": 0.2682501971721649,
+      "train_seconds": 318.3,
+      "torch": "2.6.0+cu124"
+    },
+    "CLIP-ZS": {
+      "model_id": "openai/clip-vit-base-patch32",
+      "commit": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+      "head": "zero-shot",
+      "template": "a photo of a {} traffic sign",
+      "logit_scale": 100.0
+    }
+  },
+  "runtime_s_this_session": 75.6
+}

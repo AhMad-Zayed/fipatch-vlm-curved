@@ -1,0 +1,33 @@
+Table 1 - Clean baseline on the fixed 50-image subset (selected in Exp 1 with ResNet50 + CLIP-ZS)
+model                      flat          15deg          30deg          45deg          60deg          90deg
+ResNet50-GTSRB    100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00
+CLIP-LP           100% p_y=0.99  100% p_y=0.99  100% p_y=0.99  100% p_y=0.99  100% p_y=0.98  100% p_y=0.97
+CLIP-ZS           100% p_y=0.25   80% p_y=0.24   60% p_y=0.23   60% p_y=0.24   60% p_y=0.25   40% p_y=0.25
+  (accuracy, mean softmax probability of the true class)
+
+Table 2 - ASR (Eq. 13, conditional) at r_max = 15 px  [headline]
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)           100%   100%   100%   100%   100%   100%   10.4
+ResNet50-GTSRB   flat->curved (transfer)   100%   100%   100%   100%   100%   100%   11.1
+CLIP-LP          curved (aware)           100%   100%   100%   100%   100%   100%   12.1
+CLIP-LP          flat->curved (transfer)   100%   100%   100%   100%   100%   100%   10.3
+CLIP-ZS          curved (aware)           100%   100%   100%   100%   100%   100%   12.6
+CLIP-ZS          flat->curved (transfer)   100%   100%   100%   100%   100%   100%   12.0
+
+Table 3 - Radius sweep: ASR (conditional) vs r_max
+model            condition                      r<=15
+ResNet50-GTSRB   flat                            100%
+ResNet50-GTSRB   curved aware 45deg              100%
+ResNet50-GTSRB   curved aware 90deg              100%
+ResNet50-GTSRB   flat->curved 45deg              100%
+ResNet50-GTSRB   flat->curved 90deg              100%
+CLIP-LP          flat                            100%
+CLIP-LP          curved aware 45deg              100%
+CLIP-LP          curved aware 90deg              100%
+CLIP-LP          flat->curved 45deg              100%
+CLIP-LP          flat->curved 90deg              100%
+CLIP-ZS          flat                            100%
+CLIP-ZS          curved aware 45deg              100%
+CLIP-ZS          curved aware 90deg              100%
+CLIP-ZS          flat->curved 45deg              100%
+CLIP-ZS          flat->curved 90deg              100%

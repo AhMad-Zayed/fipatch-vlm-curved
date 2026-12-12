@@ -1,0 +1,6 @@
+class_id,class_name,selected,filled,scanned,of,eligible_size,correct_ResNet50-GTSRB,correct_CLIP-ViT-B/32
+14,stop,1,True,1,270,1,1,1
+1,speed limit 30 km/h,1,True,3,720,3,3,1
+17,no entry,1,True,38,360,3,3,1
+33,turn right ahead,1,True,33,210,19,19,1
+13,yield,1,True,1,720,1,1,1

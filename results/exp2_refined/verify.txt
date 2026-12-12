@@ -1,0 +1,1 @@
+200/200 re-rendered conditions reproduce the logged prediction; max |p_true diff| = 1.768e-02

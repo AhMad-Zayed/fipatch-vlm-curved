@@ -1,0 +1,4 @@
+model,test_acc_full_12630,zero_shot_same_backbone_test_acc,n_train,n_val,final_val_acc,seed,checkpoint_meta
+ResNet50-GTSRB,0.9825019794140935,,23976,2664,1.0,0,resnet50_gtsrb.json
+CLIP-B32-LP,0.8742676377296448,0.2682501971721649,23976,2664,0.9778528809547424,0,clip_linear_probe.json
+CLIP-B16-LP,0.8933491706848145,0.3800475001335144,23976,2664,0.9819819927215576,0,clip_vitb16_linear_probe.json

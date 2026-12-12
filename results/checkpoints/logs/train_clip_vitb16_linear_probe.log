@@ -1,0 +1,17 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 24665.45it/s]
+  CLIP features train: (26640, 512) in 400s -> clip_vitb16_train.pt
+epoch   1/100  loss 1.6261  val_acc 0.8363
+epoch  10/100  loss 0.1252  val_acc 0.9666
+epoch  20/100  loss 0.0648  val_acc 0.9756
+epoch  30/100  loss 0.0434  val_acc 0.9779
+epoch  40/100  loss 0.0326  val_acc 0.9805
+epoch  50/100  loss 0.0266  val_acc 0.9809
+epoch  60/100  loss 0.0228  val_acc 0.9805
+epoch  70/100  loss 0.0206  val_acc 0.9820
+epoch  80/100  loss 0.0193  val_acc 0.9824
+epoch  90/100  loss 0.0188  val_acc 0.9820
+epoch 100/100  loss 0.0186  val_acc 0.9820
+  CLIP features test: (12630, 512) in 62s -> clip_vitb16_test.pt
+linear probe test accuracy (full GTSRB test, 12630): 0.8933; zero-shot on the same features: 0.3800  -> <REPO_ROOT>\results\checkpoints\clip_vitb16_linear_probe.pt
+exit=0

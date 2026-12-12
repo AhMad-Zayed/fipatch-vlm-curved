@@ -1,0 +1,466 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 71851.81it/s]
+models loaded in 4s: ResNet50-GTSRB, CLIP-ViT-B/32
+  class 14 (stop): 5/5 after scanning 8 of 270 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-ViT-B/32 5/5)
+  class  1 (30): 5/5 after scanning 50 of 720 (correct among size-eligible: ResNet50-GTSRB 30/30, CLIP-ViT-B/32 5/30)
+  class  2 (50): 5/5 after scanning 12 of 750 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-ViT-B/32 5/5)
+  class 17 (no entry): 5/5 after scanning 152 of 360 (correct among size-eligible: ResNet50-GTSRB 14/14, CLIP-ViT-B/32 5/14)
+  class 33 (turn right): 5/5 after scanning 99 of 210 (correct among size-eligible: ResNet50-GTSRB 53/53, CLIP-ViT-B/32 5/53)
+  class 38 (keep right): 5/5 after scanning 83 of 690 (correct among size-eligible: ResNet50-GTSRB 42/42, CLIP-ViT-B/32 5/42)
+  class 13 (yield): 5/5 after scanning 8 of 720 (correct among size-eligible: ResNet50-GTSRB 6/6, CLIP-ViT-B/32 5/6)
+  class 18 (caution): 5/5 after scanning 60 of 390 (correct among size-eligible: ResNet50-GTSRB 29/30, CLIP-ViT-B/32 5/30)
+  class 25 (road work): 4/5 after scanning 480 of 480 (correct among size-eligible: ResNet50-GTSRB 383/386, CLIP-ViT-B/32 4/386)  -> DROPPED, replaced by class 35
+  class 12 (priority): 0/5 after scanning 690 of 690 (correct among size-eligible: ResNet50-GTSRB 448/454, CLIP-ViT-B/32 0/454)  -> DROPPED, replaced by class 4
+  class 35 (ahead only): 0/5 after scanning 390 of 390 (correct among size-eligible: ResNet50-GTSRB 205/212, CLIP-ViT-B/32 0/212)  -> DROPPED, replaced by class 11
+  class  4 (70): 5/5 after scanning 14 of 660 (correct among size-eligible: ResNet50-GTSRB 5/5, CLIP-ViT-B/32 5/5)
+  class 11 (right-of-way): 0/5 after scanning 420 of 420 (correct among size-eligible: ResNet50-GTSRB 309/327, CLIP-ViT-B/32 0/327)  -> DROPPED, replaced by class 40
+  class 40 (roundabout): 2/5 after scanning 90 of 90 (correct among size-eligible: ResNet50-GTSRB 60/60, CLIP-ViT-B/32 2/60)  -> DROPPED, replaced by class 3
+  class  3 (60): 5/5 after scanning 27 of 450 (correct among size-eligible: ResNet50-GTSRB 13/13, CLIP-ViT-B/32 5/13)
+[1/400] r<=15 #  686       stop ResNet50-GTSRB  flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    6s | elapsed   0.5 min
+[2/400] r<=15 #  686       stop CLIP-ViT-B/32   flat:X q= 300 r= 9.4 | aware XXXXX | xfer XXXXX |    4s | elapsed   0.6 min
+[3/400] r<=15 # 3508       stop ResNet50-GTSRB  flat:X q= 300 r= 8.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.6 min
+[4/400] r<=15 # 3508       stop CLIP-ViT-B/32   flat:X q= 300 r= 8.7 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.7 min
+[5/400] r<=15 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 7.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   0.8 min
+[6/400] r<=15 # 6879       stop CLIP-ViT-B/32   flat:X q= 300 r= 9.9 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.9 min
+[7/400] r<=15 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 8.1 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.0 min
+[8/400] r<=15 # 4548       stop CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.1 min
+[9/400] r<=15 # 2872       stop ResNet50-GTSRB  flat:X q= 300 r=11.8 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.2 min
+[10/400] r<=15 # 2872       stop CLIP-ViT-B/32   flat:X q= 300 r=14.8 | aware XXXXX | xfer XXXXX |    7s | elapsed   1.3 min
+[11/400] r<=15 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 7.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.4 min
+[12/400] r<=15 # 9505         30 CLIP-ViT-B/32   flat:X q= 300 r=13.0 | aware XXXXX | xfer XXXXX |    7s | elapsed   1.5 min
+[13/400] r<=15 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r=11.8 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.6 min
+[14/400] r<=15 # 5914         30 CLIP-ViT-B/32   flat:X q= 300 r= 9.5 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.7 min
+[15/400] r<=15 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 6.0 | aware XXXXX | xfer XXXXX |    4s | elapsed   1.7 min
+[16/400] r<=15 #11829         30 CLIP-ViT-B/32   flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.8 min
+[17/400] r<=15 #10753         30 ResNet50-GTSRB  flat:X q= 300 r=14.2 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.9 min
+[18/400] r<=15 #10753         30 CLIP-ViT-B/32   flat:X q= 300 r= 7.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.0 min
+[19/400] r<=15 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 9.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.1 min
+[20/400] r<=15 #11758         30 CLIP-ViT-B/32   flat:X q= 300 r=12.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   2.2 min
+[21/400] r<=15 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 6.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   2.3 min
+[22/400] r<=15 # 9098         50 CLIP-ViT-B/32   flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   2.3 min
+[23/400] r<=15 # 8378         50 ResNet50-GTSRB  flat:X q= 300 r= 9.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.4 min
+[24/400] r<=15 # 8378         50 CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    7s | elapsed   2.5 min
+[25/400] r<=15 #10403         50 ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    7s | elapsed   2.7 min
+[26/400] r<=15 #10403         50 CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   2.8 min
+[27/400] r<=15 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   2.9 min
+[28/400] r<=15 # 7161         50 CLIP-ViT-B/32   flat:X q= 300 r=10.3 | aware XXXXX | xfer XXXXX |    6s | elapsed   3.0 min
+[29/400] r<=15 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 5.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   3.0 min
+[30/400] r<=15 #12343         50 CLIP-ViT-B/32   flat:X q= 300 r= 8.9 | aware XXXXX | xfer XXXXX |    7s | elapsed   3.2 min
+[31/400] r<=15 # 6371   no entry ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    9s | elapsed   3.3 min
+[32/400] r<=15 # 6371   no entry CLIP-ViT-B/32   flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    8s | elapsed   3.4 min
+[33/400] r<=15 #  388   no entry ResNet50-GTSRB  flat:X q= 300 r=10.3 | aware XXXXX | xfer XXXXX |    8s | elapsed   3.6 min
+[34/400] r<=15 #  388   no entry CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    8s | elapsed   3.7 min
+[35/400] r<=15 #11219   no entry ResNet50-GTSRB  flat:X q=1200 r= 9.0 | aware XXXXX | xfer XXXXX |   16s | elapsed   4.0 min
+[36/400] r<=15 #11219   no entry CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   4.1 min
+[37/400] r<=15 #11139   no entry ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    9s | elapsed   4.2 min
+[38/400] r<=15 #11139   no entry CLIP-ViT-B/32   flat:X q= 300 r= 9.9 | aware XXXXX | xfer XXXXX |    6s | elapsed   4.3 min
+[39/400] r<=15 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   16s | elapsed   4.6 min
+[40/400] r<=15 # 1000   no entry CLIP-ViT-B/32   flat:X q= 300 r= 8.5 | aware XXXXX | xfer XXXXX |    7s | elapsed   4.7 min
+[41/400] r<=15 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r=12.6 | aware XXXXX | xfer XXXXX |    8s | elapsed   4.8 min
+[42/400] r<=15 # 3718 turn right CLIP-ViT-B/32   flat:X q= 300 r=12.7 | aware XXXXX | xfer XXXXX |    9s | elapsed   5.0 min
+[43/400] r<=15 # 1297 turn right ResNet50-GTSRB  flat:X q= 300 r=10.0 | aware XXXXX | xfer XXXXX |    7s | elapsed   5.1 min
+[44/400] r<=15 # 1297 turn right CLIP-ViT-B/32   flat:X q= 300 r=13.2 | aware XXXXX | xfer XXXXX |    7s | elapsed   5.2 min
+[45/400] r<=15 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    9s | elapsed   5.3 min
+[46/400] r<=15 #11544 turn right CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |   10s | elapsed   5.5 min
+[47/400] r<=15 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r=10.4 | aware XXXXX | xfer XXXXX |    8s | elapsed   5.6 min
+[48/400] r<=15 # 9799 turn right CLIP-ViT-B/32   flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    8s | elapsed   5.8 min
+[49/400] r<=15 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r=10.4 | aware XXXXX | xfer XXXXX |    8s | elapsed   5.9 min
+[50/400] r<=15 #12626 turn right CLIP-ViT-B/32   flat:X q= 300 r= 7.5 | aware XXXXX | xfer XXXXX |    6s | elapsed   6.0 min
+[51/400] r<=15 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r=14.4 | aware XXXXX | xfer XXXXX |    8s | elapsed   6.1 min
+[52/400] r<=15 #11137 keep right CLIP-ViT-B/32   flat:X q= 300 r=13.9 | aware XXXXX | xfer XXXXX |    9s | elapsed   6.3 min
+[53/400] r<=15 # 5617 keep right ResNet50-GTSRB  flat:X q= 300 r= 8.4 | aware XXXXX | xfer XXXXX |    8s | elapsed   6.4 min
+[54/400] r<=15 # 5617 keep right CLIP-ViT-B/32   flat:X q= 300 r=11.5 | aware XXXXX | xfer XXXXX |    7s | elapsed   6.5 min
+[55/400] r<=15 # 6712 keep right ResNet50-GTSRB  flat:X q= 300 r=12.9 | aware XXXXX | xfer XXXXX |    8s | elapsed   6.7 min
+[56/400] r<=15 # 6712 keep right CLIP-ViT-B/32   flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    8s | elapsed   6.8 min
+[57/400] r<=15 # 4097 keep right ResNet50-GTSRB  flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    6s | elapsed   6.9 min
+[58/400] r<=15 # 4097 keep right CLIP-ViT-B/32   flat:X q= 300 r=14.2 | aware XXXXX | xfer XXXXX |    9s | elapsed   7.1 min
+[59/400] r<=15 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   7.2 min
+[60/400] r<=15 # 7207 keep right CLIP-ViT-B/32   flat:X q= 300 r=11.9 | aware XXXXX | xfer XXXXX |    7s | elapsed   7.3 min
+[61/400] r<=15 #11102      yield ResNet50-GTSRB  flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    7s | elapsed   7.4 min
+[62/400] r<=15 #11102      yield CLIP-ViT-B/32   flat:X q= 300 r=12.7 | aware XXXXX | xfer XXXXX |    6s | elapsed   7.5 min
+[63/400] r<=15 # 9823      yield ResNet50-GTSRB  flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    7s | elapsed   7.6 min
+[64/400] r<=15 # 9823      yield CLIP-ViT-B/32   flat:X q= 300 r= 8.8 | aware XXXXX | xfer XXXXX |    8s | elapsed   7.8 min
+[65/400] r<=15 # 5897      yield ResNet50-GTSRB  flat:X q= 300 r=10.7 | aware XXXXX | xfer XXXXX |    6s | elapsed   7.9 min
+[66/400] r<=15 # 5897      yield CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    9s | elapsed   8.0 min
+[67/400] r<=15 # 1930      yield ResNet50-GTSRB  flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    7s | elapsed   8.1 min
+[68/400] r<=15 # 1930      yield CLIP-ViT-B/32   flat:X q= 300 r=14.8 | aware XXXXX | xfer XXXXX |    6s | elapsed   8.2 min
+[69/400] r<=15 #10846      yield ResNet50-GTSRB  flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    8s | elapsed   8.4 min
+[70/400] r<=15 #10846      yield CLIP-ViT-B/32   flat:X q= 300 r= 9.0 | aware XXXXX | xfer XXXXX |    7s | elapsed   8.5 min
+[71/400] r<=15 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.6 min
+[72/400] r<=15 # 8590    caution CLIP-ViT-B/32   flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    7s | elapsed   8.7 min
+[73/400] r<=15 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 9.5 | aware XXXXX | xfer XXXXX |    7s | elapsed   8.8 min
+[74/400] r<=15 # 2974    caution CLIP-ViT-B/32   flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    8s | elapsed   8.9 min
+[75/400] r<=15 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed   9.2 min
+[76/400] r<=15 #10320    caution CLIP-ViT-B/32   flat:X q= 300 r=12.9 | aware XXXXX | xfer XXXXX |    6s | elapsed   9.3 min
+[77/400] r<=15 # 7196    caution ResNet50-GTSRB  flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed   9.4 min
+[78/400] r<=15 # 7196    caution CLIP-ViT-B/32   flat:X q= 300 r=12.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   9.5 min
+[79/400] r<=15 # 7797    caution ResNet50-GTSRB  flat:X q= 300 r=13.9 | aware XXXXX | xfer XXXXX |    7s | elapsed   9.6 min
+[80/400] r<=15 # 7797    caution CLIP-ViT-B/32   flat:X q= 300 r= 4.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   9.7 min
+[81/400] r<=15 #  398         70 ResNet50-GTSRB  flat:X q= 300 r=14.7 | aware XXXXX | xfer XXXXX |    7s | elapsed   9.8 min
+[82/400] r<=15 #  398         70 CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    9s | elapsed   9.9 min
+[83/400] r<=15 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 7.4 | aware XXXXX | xfer XXXXX |    7s | elapsed  10.0 min
+[84/400] r<=15 # 4862         70 CLIP-ViT-B/32   flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    7s | elapsed  10.2 min
+[85/400] r<=15 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 9.3 | aware XXXXX | xfer XXXXX |    7s | elapsed  10.3 min
+[86/400] r<=15 # 7914         70 CLIP-ViT-B/32   flat:X q= 300 r=12.5 | aware XXXXX | xfer XXXXX |   10s | elapsed  10.5 min
+[87/400] r<=15 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r=12.9 | aware XXXXX | xfer XXXXX |    7s | elapsed  10.6 min
+[88/400] r<=15 # 6795         70 CLIP-ViT-B/32   flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    7s | elapsed  10.7 min
+[89/400] r<=15 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 8.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.8 min
+[90/400] r<=15 #11944         70 CLIP-ViT-B/32   flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    7s | elapsed  10.9 min
+[91/400] r<=15 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 6.4 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.0 min
+[92/400] r<=15 # 4843         60 CLIP-ViT-B/32   flat:X q= 300 r= 9.2 | aware XXXXX | xfer XXXXX |    7s | elapsed  11.1 min
+[93/400] r<=15 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r=12.8 | aware XXXXX | xfer XXXXX |    7s | elapsed  11.2 min
+[94/400] r<=15 # 4589         60 CLIP-ViT-B/32   flat:X q= 300 r=11.7 | aware XXXXX | xfer XXXXX |    7s | elapsed  11.3 min
+[95/400] r<=15 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 6.7 | aware XXXXX | xfer XXXXX |    7s | elapsed  11.5 min
+[96/400] r<=15 # 5136         60 CLIP-ViT-B/32   flat:X q= 300 r=14.1 | aware XXXXX | xfer XXXXX |    9s | elapsed  11.6 min
+[97/400] r<=15 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.7 min
+[98/400] r<=15 #12589         60 CLIP-ViT-B/32   flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    9s | elapsed  11.8 min
+[99/400] r<=15 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 7.3 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.9 min
+[100/400] r<=15 # 7338         60 CLIP-ViT-B/32   flat:X q= 300 r=10.8 | aware XXXXX | xfer XXXXX |    7s | elapsed  12.0 min
+[101/400] r<=3 #  686       stop ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  12.3 min
+[102/400] r<=3 #  686       stop CLIP-ViT-B/32   flat:X q= 600 r= 1.7 | aware ..XXX | xfer ..XXX |    8s | elapsed  12.4 min
+[103/400] r<=3 # 3508       stop ResNet50-GTSRB  flat:. q=1500 r= 3.0 | aware ..... | xfer ..... |   15s | elapsed  12.7 min
+[104/400] r<=3 # 3508       stop CLIP-ViT-B/32   flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  12.7 min
+[105/400] r<=3 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  12.8 min
+[106/400] r<=3 # 6879       stop CLIP-ViT-B/32   flat:X q= 300 r= 2.7 | aware XXXXX | xfer X.XXX |    4s | elapsed  12.9 min
+[107/400] r<=3 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 2.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  12.9 min
+[108/400] r<=3 # 4548       stop CLIP-ViT-B/32   flat:X q= 600 r= 3.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  13.0 min
+[109/400] r<=3 # 2872       stop ResNet50-GTSRB  flat:. q=1500 r= 3.0 | aware ..... | xfer ..... |   15s | elapsed  13.2 min
+[110/400] r<=3 # 2872       stop CLIP-ViT-B/32   flat:X q= 600 r= 1.9 | aware X.... | xfer ..... |   16s | elapsed  13.5 min
+[111/400] r<=3 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  13.6 min
+[112/400] r<=3 # 9505         30 CLIP-ViT-B/32   flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    5s | elapsed  13.7 min
+[113/400] r<=3 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  13.7 min
+[114/400] r<=3 # 5914         30 CLIP-ViT-B/32   flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  13.8 min
+[115/400] r<=3 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  13.9 min
+[116/400] r<=3 #11829         30 CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  13.9 min
+[117/400] r<=3 #10753         30 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.0 min
+[118/400] r<=3 #10753         30 CLIP-ViT-B/32   flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  14.1 min
+[119/400] r<=3 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    6s | elapsed  14.2 min
+[120/400] r<=3 #11758         30 CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  14.2 min
+[121/400] r<=3 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 1.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  14.3 min
+[122/400] r<=3 # 9098         50 CLIP-ViT-B/32   flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  14.4 min
+[123/400] r<=3 # 8378         50 ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ...XX | xfer ..... |   17s | elapsed  14.7 min
+[124/400] r<=3 # 8378         50 CLIP-ViT-B/32   flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.7 min
+[125/400] r<=3 #10403         50 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.8 min
+[126/400] r<=3 #10403         50 CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  14.8 min
+[127/400] r<=3 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.9 min
+[128/400] r<=3 # 7161         50 CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  14.9 min
+[129/400] r<=3 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.0 min
+[130/400] r<=3 #12343         50 CLIP-ViT-B/32   flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.1 min
+[131/400] r<=3 # 6371   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.4 | aware ..... | xfer ..... |   16s | elapsed  15.3 min
+[132/400] r<=3 # 6371   no entry CLIP-ViT-B/32   flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  15.4 min
+[133/400] r<=3 #  388   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  15.6 min
+[134/400] r<=3 #  388   no entry CLIP-ViT-B/32   flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.7 min
+[135/400] r<=3 #11219   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  15.9 min
+[136/400] r<=3 #11219   no entry CLIP-ViT-B/32   flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  16.0 min
+[137/400] r<=3 #11139   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   16s | elapsed  16.3 min
+[138/400] r<=3 #11139   no entry CLIP-ViT-B/32   flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  16.3 min
+[139/400] r<=3 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  16.6 min
+[140/400] r<=3 # 1000   no entry CLIP-ViT-B/32   flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  16.6 min
+[141/400] r<=3 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  16.7 min
+[142/400] r<=3 # 3718 turn right CLIP-ViT-B/32   flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  16.7 min
+[143/400] r<=3 # 1297 turn right ResNet50-GTSRB  flat:X q= 900 r= 3.0 | aware XXXXX | xfer XXXXX |    9s | elapsed  16.9 min
+[144/400] r<=3 # 1297 turn right CLIP-ViT-B/32   flat:X q= 300 r= 1.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  16.9 min
+[145/400] r<=3 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.0 min
+[146/400] r<=3 #11544 turn right CLIP-ViT-B/32   flat:X q= 300 r= 2.4 | aware XXXXX | xfer XXXXX |    4s | elapsed  17.1 min
+[147/400] r<=3 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.1 min
+[148/400] r<=3 # 9799 turn right CLIP-ViT-B/32   flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.2 min
+[149/400] r<=3 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.2 min
+[150/400] r<=3 #12626 turn right CLIP-ViT-B/32   flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  17.3 min
+[151/400] r<=3 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.3 min
+[152/400] r<=3 #11137 keep right CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.4 min
+[153/400] r<=3 # 5617 keep right ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  17.7 min
+[154/400] r<=3 # 5617 keep right CLIP-ViT-B/32   flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  17.7 min
+[155/400] r<=3 # 6712 keep right ResNet50-GTSRB  flat:. q=1500 r= 2.0 | aware ..... | xfer ..... |   16s | elapsed  18.0 min
+[156/400] r<=3 # 6712 keep right CLIP-ViT-B/32   flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.0 min
+[157/400] r<=3 # 4097 keep right ResNet50-GTSRB  flat:X q= 900 r= 2.7 | aware XXXX. | xfer XX... |   11s | elapsed  18.2 min
+[158/400] r<=3 # 4097 keep right CLIP-ViT-B/32   flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.3 min
+[159/400] r<=3 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    6s | elapsed  18.4 min
+[160/400] r<=3 # 7207 keep right CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  18.4 min
+[161/400] r<=3 #11102      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   16s | elapsed  18.7 min
+[162/400] r<=3 #11102      yield CLIP-ViT-B/32   flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  18.8 min
+[163/400] r<=3 # 9823      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  19.0 min
+[164/400] r<=3 # 9823      yield CLIP-ViT-B/32   flat:X q= 300 r= 1.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  19.1 min
+[165/400] r<=3 # 5897      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  19.3 min
+[166/400] r<=3 # 5897      yield CLIP-ViT-B/32   flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  19.4 min
+[167/400] r<=3 # 1930      yield ResNet50-GTSRB  flat:. q=1500 r= 2.1 | aware ..... | xfer ..... |   16s | elapsed  19.6 min
+[168/400] r<=3 # 1930      yield CLIP-ViT-B/32   flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  19.7 min
+[169/400] r<=3 #10846      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  20.0 min
+[170/400] r<=3 #10846      yield CLIP-ViT-B/32   flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.0 min
+[171/400] r<=3 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.1 min
+[172/400] r<=3 # 8590    caution CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  20.1 min
+[173/400] r<=3 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.2 min
+[174/400] r<=3 # 2974    caution CLIP-ViT-B/32   flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXX. |    4s | elapsed  20.3 min
+[175/400] r<=3 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  20.5 min
+[176/400] r<=3 #10320    caution CLIP-ViT-B/32   flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.6 min
+[177/400] r<=3 # 7196    caution ResNet50-GTSRB  flat:X q= 600 r= 2.6 | aware XXXXX | xfer XXXXX |    6s | elapsed  20.7 min
+[178/400] r<=3 # 7196    caution CLIP-ViT-B/32   flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.7 min
+[179/400] r<=3 # 7797    caution ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.8 min
+[180/400] r<=3 # 7797    caution CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  20.8 min
+[181/400] r<=3 #  398         70 ResNet50-GTSRB  flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.9 min
+[182/400] r<=3 #  398         70 CLIP-ViT-B/32   flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  20.9 min
+[183/400] r<=3 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.0 min
+[184/400] r<=3 # 4862         70 CLIP-ViT-B/32   flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  21.1 min
+[185/400] r<=3 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.1 min
+[186/400] r<=3 # 7914         70 CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  21.2 min
+[187/400] r<=3 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r= 1.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.2 min
+[188/400] r<=3 # 6795         70 CLIP-ViT-B/32   flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  21.3 min
+[189/400] r<=3 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.4 min
+[190/400] r<=3 #11944         70 CLIP-ViT-B/32   flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.4 min
+[191/400] r<=3 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.5 min
+[192/400] r<=3 # 4843         60 CLIP-ViT-B/32   flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  21.5 min
+[193/400] r<=3 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  21.6 min
+[194/400] r<=3 # 4589         60 CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.7 min
+[195/400] r<=3 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 2.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.7 min
+[196/400] r<=3 # 5136         60 CLIP-ViT-B/32   flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  21.8 min
+[197/400] r<=3 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.8 min
+[198/400] r<=3 #12589         60 CLIP-ViT-B/32   flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  21.9 min
+[199/400] r<=3 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 1.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.9 min
+[200/400] r<=3 # 7338         60 CLIP-ViT-B/32   flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  22.0 min
+[201/400] r<=5 #  686       stop ResNet50-GTSRB  flat:X q=1200 r= 5.0 | aware XXXXX | xfer XXXXX |   13s | elapsed  22.2 min
+[202/400] r<=5 #  686       stop CLIP-ViT-B/32   flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    5s | elapsed  22.3 min
+[203/400] r<=5 # 3508       stop ResNet50-GTSRB  flat:X q= 900 r= 5.0 | aware XXXXX | xfer XXXXX |    9s | elapsed  22.5 min
+[204/400] r<=5 # 3508       stop CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  22.5 min
+[205/400] r<=5 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  22.6 min
+[206/400] r<=5 # 6879       stop CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  22.6 min
+[207/400] r<=5 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.7 min
+[208/400] r<=5 # 4548       stop CLIP-ViT-B/32   flat:X q= 300 r= 4.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.7 min
+[209/400] r<=5 # 2872       stop ResNet50-GTSRB  flat:X q= 900 r= 5.0 | aware XXXXX | xfer XXXXX |    9s | elapsed  22.9 min
+[210/400] r<=5 # 2872       stop CLIP-ViT-B/32   flat:. q=1500 r= 2.9 | aware X.XXX | xfer ..... |   12s | elapsed  23.1 min
+[211/400] r<=5 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.2 min
+[212/400] r<=5 # 9505         30 CLIP-ViT-B/32   flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.2 min
+[213/400] r<=5 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r= 3.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.3 min
+[214/400] r<=5 # 5914         30 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.3 min
+[215/400] r<=5 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.4 min
+[216/400] r<=5 #11829         30 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.4 min
+[217/400] r<=5 #10753         30 ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.5 min
+[218/400] r<=5 #10753         30 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.5 min
+[219/400] r<=5 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.6 min
+[220/400] r<=5 #11758         30 CLIP-ViT-B/32   flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.6 min
+[221/400] r<=5 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.7 min
+[222/400] r<=5 # 9098         50 CLIP-ViT-B/32   flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.7 min
+[223/400] r<=5 # 8378         50 ResNet50-GTSRB  flat:X q= 600 r= 3.6 | aware XXXXX | xfer XXXXX |    7s | elapsed  23.9 min
+[224/400] r<=5 # 8378         50 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.9 min
+[225/400] r<=5 #10403         50 ResNet50-GTSRB  flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.0 min
+[226/400] r<=5 #10403         50 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.0 min
+[227/400] r<=5 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.1 min
+[228/400] r<=5 # 7161         50 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.1 min
+[229/400] r<=5 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.2 min
+[230/400] r<=5 #12343         50 CLIP-ViT-B/32   flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.2 min
+[231/400] r<=5 # 6371   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   14s | elapsed  24.5 min
+[232/400] r<=5 # 6371   no entry CLIP-ViT-B/32   flat:X q= 300 r= 3.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  24.5 min
+[233/400] r<=5 #  388   no entry ResNet50-GTSRB  flat:X q= 600 r= 5.0 | aware XXXXX | xfer XXXXX |    7s | elapsed  24.6 min
+[234/400] r<=5 #  388   no entry CLIP-ViT-B/32   flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  24.7 min
+[235/400] r<=5 #11219   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   16s | elapsed  25.0 min
+[236/400] r<=5 #11219   no entry CLIP-ViT-B/32   flat:X q= 300 r= 3.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.0 min
+[237/400] r<=5 #11139   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  25.3 min
+[238/400] r<=5 #11139   no entry CLIP-ViT-B/32   flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  25.4 min
+[239/400] r<=5 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   16s | elapsed  25.6 min
+[240/400] r<=5 # 1000   no entry CLIP-ViT-B/32   flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  25.7 min
+[241/400] r<=5 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  25.8 min
+[242/400] r<=5 # 3718 turn right CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  25.8 min
+[243/400] r<=5 # 1297 turn right ResNet50-GTSRB  flat:X q= 900 r= 4.0 | aware XXXXX | xfer XXXXX |    8s | elapsed  26.0 min
+[244/400] r<=5 # 1297 turn right CLIP-ViT-B/32   flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.0 min
+[245/400] r<=5 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.1 min
+[246/400] r<=5 #11544 turn right CLIP-ViT-B/32   flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.1 min
+[247/400] r<=5 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.2 min
+[248/400] r<=5 # 9799 turn right CLIP-ViT-B/32   flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXX. |    4s | elapsed  26.3 min
+[249/400] r<=5 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r= 4.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.3 min
+[250/400] r<=5 #12626 turn right CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.4 min
+[251/400] r<=5 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.4 min
+[252/400] r<=5 #11137 keep right CLIP-ViT-B/32   flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.5 min
+[253/400] r<=5 # 5617 keep right ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  26.8 min
+[254/400] r<=5 # 5617 keep right CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.8 min
+[255/400] r<=5 # 6712 keep right ResNet50-GTSRB  flat:. q=1500 r= 3.0 | aware ..... | xfer ..... |   16s | elapsed  27.1 min
+[256/400] r<=5 # 6712 keep right CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  27.2 min
+[257/400] r<=5 # 4097 keep right ResNet50-GTSRB  flat:X q= 300 r= 4.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  27.2 min
+[258/400] r<=5 # 4097 keep right CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  27.3 min
+[259/400] r<=5 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  27.4 min
+[260/400] r<=5 # 7207 keep right CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  27.4 min
+[261/400] r<=5 #11102      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  27.7 min
+[262/400] r<=5 #11102      yield CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  27.7 min
+[263/400] r<=5 # 9823      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware XXXXX | xfer ..... |   11s | elapsed  27.9 min
+[264/400] r<=5 # 9823      yield CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.0 min
+[265/400] r<=5 # 5897      yield ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.1 min
+[266/400] r<=5 # 5897      yield CLIP-ViT-B/32   flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.1 min
+[267/400] r<=5 # 1930      yield ResNet50-GTSRB  flat:X q= 600 r= 5.0 | aware XXXXX | xfer XXXXX |    7s | elapsed  28.3 min
+[268/400] r<=5 # 1930      yield CLIP-ViT-B/32   flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.3 min
+[269/400] r<=5 #10846      yield ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.4 min
+[270/400] r<=5 #10846      yield CLIP-ViT-B/32   flat:X q= 300 r= 3.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  28.4 min
+[271/400] r<=5 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.5 min
+[272/400] r<=5 # 8590    caution CLIP-ViT-B/32   flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.6 min
+[273/400] r<=5 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 3.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.6 min
+[274/400] r<=5 # 2974    caution CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.7 min
+[275/400] r<=5 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  29.0 min
+[276/400] r<=5 #10320    caution CLIP-ViT-B/32   flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.0 min
+[277/400] r<=5 # 7196    caution ResNet50-GTSRB  flat:X q= 600 r= 3.7 | aware XXXXX | xfer XXXXX |    7s | elapsed  29.1 min
+[278/400] r<=5 # 7196    caution CLIP-ViT-B/32   flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.2 min
+[279/400] r<=5 # 7797    caution ResNet50-GTSRB  flat:X q= 600 r= 4.7 | aware XXXXX | xfer XXXXX |    5s | elapsed  29.3 min
+[280/400] r<=5 # 7797    caution CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.4 min
+[281/400] r<=5 #  398         70 ResNet50-GTSRB  flat:X q= 300 r= 4.1 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.4 min
+[282/400] r<=5 #  398         70 CLIP-ViT-B/32   flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.5 min
+[283/400] r<=5 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.6 min
+[284/400] r<=5 # 4862         70 CLIP-ViT-B/32   flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.6 min
+[285/400] r<=5 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.7 min
+[286/400] r<=5 # 7914         70 CLIP-ViT-B/32   flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  29.8 min
+[287/400] r<=5 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.8 min
+[288/400] r<=5 # 6795         70 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.9 min
+[289/400] r<=5 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.0 min
+[290/400] r<=5 #11944         70 CLIP-ViT-B/32   flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    5s | elapsed  30.1 min
+[291/400] r<=5 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.1 min
+[292/400] r<=5 # 4843         60 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.2 min
+[293/400] r<=5 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  30.3 min
+[294/400] r<=5 # 4589         60 CLIP-ViT-B/32   flat:X q= 300 r= 4.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.3 min
+[295/400] r<=5 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.4 min
+[296/400] r<=5 # 5136         60 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.5 min
+[297/400] r<=5 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.5 min
+[298/400] r<=5 #12589         60 CLIP-ViT-B/32   flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.6 min
+[299/400] r<=5 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 1.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.7 min
+[300/400] r<=5 # 7338         60 CLIP-ViT-B/32   flat:X q= 300 r= 3.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  30.7 min
+[301/400] r<=7 #  686       stop ResNet50-GTSRB  flat:X q= 600 r= 6.4 | aware XXXXX | xfer XXXXX |    8s | elapsed  30.9 min
+[302/400] r<=7 #  686       stop CLIP-ViT-B/32   flat:X q= 300 r= 6.1 | aware XXXXX | xfer XXXXX |    5s | elapsed  30.9 min
+[303/400] r<=7 # 3508       stop ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  31.0 min
+[304/400] r<=7 # 3508       stop CLIP-ViT-B/32   flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  31.1 min
+[305/400] r<=7 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 6.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  31.2 min
+[306/400] r<=7 # 6879       stop CLIP-ViT-B/32   flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    5s | elapsed  31.2 min
+[307/400] r<=7 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    5s | elapsed  31.3 min
+[308/400] r<=7 # 4548       stop CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  31.4 min
+[309/400] r<=7 # 2872       stop ResNet50-GTSRB  flat:X q= 900 r= 7.0 | aware XXXXX | xfer XXXXX |   10s | elapsed  31.6 min
+[310/400] r<=7 # 2872       stop CLIP-ViT-B/32   flat:X q=1500 r= 7.0 | aware X..XX | xfer XXXXX |   20s | elapsed  31.9 min
+[311/400] r<=7 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 6.7 | aware XXXXX | xfer XXXXX |    5s | elapsed  32.0 min
+[312/400] r<=7 # 9505         30 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  32.1 min
+[313/400] r<=7 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r= 6.4 | aware XXXXX | xfer XXXXX |    4s | elapsed  32.1 min
+[314/400] r<=7 # 5914         30 CLIP-ViT-B/32   flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  32.2 min
+[315/400] r<=7 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 4.1 | aware XXXXX | xfer XXXXX |    4s | elapsed  32.3 min
+[316/400] r<=7 #11829         30 CLIP-ViT-B/32   flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  32.4 min
+[317/400] r<=7 #10753         30 ResNet50-GTSRB  flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  32.5 min
+[318/400] r<=7 #10753         30 CLIP-ViT-B/32   flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  32.5 min
+[319/400] r<=7 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 5.1 | aware XXXXX | xfer XXXXX |    4s | elapsed  32.6 min
+[320/400] r<=7 #11758         30 CLIP-ViT-B/32   flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  32.7 min
+[321/400] r<=7 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 6.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  32.8 min
+[322/400] r<=7 # 9098         50 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  32.8 min
+[323/400] r<=7 # 8378         50 ResNet50-GTSRB  flat:X q= 600 r= 4.4 | aware XXXXX | xfer XXXXX |    7s | elapsed  33.0 min
+[324/400] r<=7 # 8378         50 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  33.0 min
+[325/400] r<=7 #10403         50 ResNet50-GTSRB  flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  33.1 min
+[326/400] r<=7 #10403         50 CLIP-ViT-B/32   flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    5s | elapsed  33.2 min
+[327/400] r<=7 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r= 5.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  33.3 min
+[328/400] r<=7 # 7161         50 CLIP-ViT-B/32   flat:X q= 300 r= 5.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  33.4 min
+[329/400] r<=7 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  33.4 min
+[330/400] r<=7 #12343         50 CLIP-ViT-B/32   flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  33.5 min
+[331/400] r<=7 # 6371   no entry ResNet50-GTSRB  flat:X q=1500 r= 6.8 | aware XXXXX | xfer XXXXX |   15s | elapsed  33.8 min
+[332/400] r<=7 # 6371   no entry CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  33.8 min
+[333/400] r<=7 #  388   no entry ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  33.9 min
+[334/400] r<=7 #  388   no entry CLIP-ViT-B/32   flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    5s | elapsed  34.0 min
+[335/400] r<=7 #11219   no entry ResNet50-GTSRB  flat:X q=1200 r= 7.0 | aware XXXXX | xfer XXXXX |   15s | elapsed  34.2 min
+[336/400] r<=7 #11219   no entry CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  34.3 min
+[337/400] r<=7 #11139   no entry ResNet50-GTSRB  flat:X q=1200 r= 7.0 | aware XXXXX | xfer XXXXX |   13s | elapsed  34.5 min
+[338/400] r<=7 #11139   no entry CLIP-ViT-B/32   flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  34.6 min
+[339/400] r<=7 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   16s | elapsed  34.9 min
+[340/400] r<=7 # 1000   no entry CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.0 min
+[341/400] r<=7 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.0 min
+[342/400] r<=7 # 3718 turn right CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.1 min
+[343/400] r<=7 # 1297 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.2 min
+[344/400] r<=7 # 1297 turn right CLIP-ViT-B/32   flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.3 min
+[345/400] r<=7 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.4 min
+[346/400] r<=7 #11544 turn right CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.4 min
+[347/400] r<=7 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r= 5.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.5 min
+[348/400] r<=7 # 9799 turn right CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.6 min
+[349/400] r<=7 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.7 min
+[350/400] r<=7 #12626 turn right CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.7 min
+[351/400] r<=7 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.8 min
+[352/400] r<=7 #11137 keep right CLIP-ViT-B/32   flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.9 min
+[353/400] r<=7 # 5617 keep right ResNet50-GTSRB  flat:X q= 600 r= 6.4 | aware XXXXX | xfer XXXXX |    8s | elapsed  36.0 min
+[354/400] r<=7 # 5617 keep right CLIP-ViT-B/32   flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.1 min
+[355/400] r<=7 # 6712 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.2 min
+[356/400] r<=7 # 6712 keep right CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.3 min
+[357/400] r<=7 # 4097 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.4 min
+[358/400] r<=7 # 4097 keep right CLIP-ViT-B/32   flat:X q= 300 r= 6.3 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.4 min
+[359/400] r<=7 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.5 min
+[360/400] r<=7 # 7207 keep right CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.6 min
+[361/400] r<=7 #11102      yield ResNet50-GTSRB  flat:X q= 900 r= 7.0 | aware XXXXX | xfer XXXXX |   12s | elapsed  36.8 min
+[362/400] r<=7 #11102      yield CLIP-ViT-B/32   flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  36.9 min
+[363/400] r<=7 # 9823      yield ResNet50-GTSRB  flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.0 min
+[364/400] r<=7 # 9823      yield CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.0 min
+[365/400] r<=7 # 5897      yield ResNet50-GTSRB  flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.1 min
+[366/400] r<=7 # 5897      yield CLIP-ViT-B/32   flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.2 min
+[367/400] r<=7 # 1930      yield ResNet50-GTSRB  flat:X q= 600 r= 7.0 | aware XXXXX | xfer XXXXX |    6s | elapsed  37.3 min
+[368/400] r<=7 # 1930      yield CLIP-ViT-B/32   flat:X q= 300 r= 4.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.4 min
+[369/400] r<=7 #10846      yield ResNet50-GTSRB  flat:X q= 300 r= 5.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.4 min
+[370/400] r<=7 #10846      yield CLIP-ViT-B/32   flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.5 min
+[371/400] r<=7 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.6 min
+[372/400] r<=7 # 8590    caution CLIP-ViT-B/32   flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.7 min
+[373/400] r<=7 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.8 min
+[374/400] r<=7 # 2974    caution CLIP-ViT-B/32   flat:X q= 300 r= 5.7 | aware XXXXX | xfer XXXXX |    5s | elapsed  37.8 min
+[375/400] r<=7 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   15s | elapsed  38.1 min
+[376/400] r<=7 #10320    caution CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.1 min
+[377/400] r<=7 # 7196    caution ResNet50-GTSRB  flat:X q= 300 r= 4.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.2 min
+[378/400] r<=7 # 7196    caution CLIP-ViT-B/32   flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.3 min
+[379/400] r<=7 # 7797    caution ResNet50-GTSRB  flat:X q= 300 r= 6.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.3 min
+[380/400] r<=7 # 7797    caution CLIP-ViT-B/32   flat:X q= 300 r= 5.1 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.4 min
+[381/400] r<=7 #  398         70 ResNet50-GTSRB  flat:X q= 300 r= 5.1 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.5 min
+[382/400] r<=7 #  398         70 CLIP-ViT-B/32   flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    5s | elapsed  38.6 min
+[383/400] r<=7 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.6 min
+[384/400] r<=7 # 4862         70 CLIP-ViT-B/32   flat:X q= 300 r= 5.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.7 min
+[385/400] r<=7 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  38.8 min
+[386/400] r<=7 # 7914         70 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  38.9 min
+[387/400] r<=7 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r= 6.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.9 min
+[388/400] r<=7 # 6795         70 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  39.0 min
+[389/400] r<=7 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 5.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  39.1 min
+[390/400] r<=7 #11944         70 CLIP-ViT-B/32   flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  39.2 min
+[391/400] r<=7 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 6.4 | aware XXXXX | xfer XXXXX |    4s | elapsed  39.2 min
+[392/400] r<=7 # 4843         60 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  39.3 min
+[393/400] r<=7 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  39.4 min
+[394/400] r<=7 # 4589         60 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  39.5 min
+[395/400] r<=7 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  39.6 min
+[396/400] r<=7 # 5136         60 CLIP-ViT-B/32   flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  39.6 min
+[397/400] r<=7 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 5.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  39.7 min
+[398/400] r<=7 #12589         60 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  39.8 min
+[399/400] r<=7 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  39.9 min
+[400/400] r<=7 # 7338         60 CLIP-ViT-B/32   flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  39.9 min
+Table 1 - Clean baseline (50 images, all correct when flat by selection)
+model                      flat          15deg          30deg          45deg          60deg          90deg
+ResNet50-GTSRB    100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00
+CLIP-ViT-B/32     100% p_y=0.23  100% p_y=0.23   94% p_y=0.23   82% p_y=0.23   74% p_y=0.23   62% p_y=0.21
+  (accuracy, mean softmax probability of the true class)
+
+Table 2 - ASR (Eq. 13, conditional) at r_max = 15 px  [headline]
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            96%    96%    96%    96%    96%    96%   9.8
+ResNet50-GTSRB   flat->curved (transfer)    96%    96%    96%    96%    96%    96%   9.6
+CLIP-ViT-B/32    curved (aware)           100%   100%   100%   100%   100%   100%   11.4
+CLIP-ViT-B/32    flat->curved (transfer)   100%   100%   100%   100%   100%   100%   11.3
+
+Table 2b - ASR (Eq. 13, conditional) at r_max = 3 px
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            66%    66%    66%    66%    68%    66%   1.9
+ResNet50-GTSRB   flat->curved (transfer)    66%    66%    66%    64%    64%    64%   1.9
+CLIP-ViT-B/32    curved (aware)           100%    98%    96%    98%    97%    97%   2.5
+CLIP-ViT-B/32    flat->curved (transfer)   100%    96%    94%    98%    97%    94%   2.5
+
+Table 2b - ASR (Eq. 13, conditional) at r_max = 5 px
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            82%    84%    84%    84%    84%    84%   3.6
+ResNet50-GTSRB   flat->curved (transfer)    82%    82%    82%    82%    82%    82%   3.6
+CLIP-ViT-B/32    curved (aware)            98%   100%    98%   100%   100%   100%   4.4
+CLIP-ViT-B/32    flat->curved (transfer)    98%    98%    98%    98%    97%    94%   4.4
+
+Table 2b - ASR (Eq. 13, conditional) at r_max = 7 px
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            96%    96%    96%    96%    96%    96%   5.8
+ResNet50-GTSRB   flat->curved (transfer)    96%    96%    96%    96%    96%    96%   5.6
+CLIP-ViT-B/32    curved (aware)           100%   100%    98%    98%   100%   100%   6.2
+CLIP-ViT-B/32    flat->curved (transfer)   100%   100%   100%   100%   100%   100%   6.2
+
+Table 3 - Radius sweep: ASR (conditional) vs r_max
+model            condition                       r<=3    r<=5    r<=7   r<=15
+ResNet50-GTSRB   flat                             66%     82%     96%     96%
+ResNet50-GTSRB   curved aware 45deg               66%     84%     96%     96%
+ResNet50-GTSRB   curved aware 90deg               66%     84%     96%     96%
+ResNet50-GTSRB   flat->curved 45deg               64%     82%     96%     96%
+ResNet50-GTSRB   flat->curved 90deg               64%     82%     96%     96%
+CLIP-ViT-B/32    flat                            100%     98%    100%    100%
+CLIP-ViT-B/32    curved aware 45deg               98%    100%     98%    100%
+CLIP-ViT-B/32    curved aware 90deg               97%    100%    100%    100%
+CLIP-ViT-B/32    flat->curved 45deg               98%     98%    100%    100%
+CLIP-ViT-B/32    flat->curved 90deg               94%     94%    100%    100%
+total 2396s
+exit 0

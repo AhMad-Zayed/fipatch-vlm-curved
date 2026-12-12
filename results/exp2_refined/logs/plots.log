@@ -1,0 +1,16 @@
+figures:
+  -> exp2_refined/visuals/fig_asr_vs_radius.png / .pdf
+  -> exp2_refined/visuals/fig_asr_vs_curvature.png / .pdf
+  -> exp2_refined/visuals/fig_validity_clean_accuracy.png / .pdf
+grids:
+  -> exp2_refined/visuals/grid_overview_resnet50.png / .pdf
+  -> exp2_refined/visuals/grid_radius_resnet50.png / .pdf
+  -> exp2_refined/visuals/grid_overview_clip_lp.png / .pdf
+  -> exp2_refined/visuals/grid_radius_clip_lp.png / .pdf
+  -> exp2_refined/visuals/grid_overview_clip_zs.png / .pdf
+  -> exp2_refined/visuals/grid_radius_clip_zs.png / .pdf
+  -> exp2_refined/visuals/grid_render_exp1_vs_exp2.png / .pdf
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 66340.78it/s]
+verify: 200/200 re-rendered conditions reproduce the logged prediction; max |p_true diff| = 1.768e-02
+done

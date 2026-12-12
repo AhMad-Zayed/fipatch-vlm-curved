@@ -1,0 +1,675 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 56805.15it/s]
+models loaded in 4s: ResNet50-GTSRB, CLIP-LP, CLIP-ZS
+  clean flat on subset: ResNet50-GTSRB  50/50 correct
+  clean flat on subset: CLIP-LP         49/50 correct  wrong: #11829 speed limit 30 km/h -> speed limit 80 km/h
+  clean flat on subset: CLIP-ZS         50/50 correct
+[1/600] r<=15 #  686       stop ResNet50-GTSRB  flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    7s | elapsed   0.2 min
+[2/600] r<=15 #  686       stop CLIP-LP         flat:X q= 300 r= 9.3 | aware XXXXX | xfer XXXXX |    6s | elapsed   0.3 min
+[3/600] r<=15 #  686       stop CLIP-ZS         flat:X q= 300 r= 9.4 | aware XXXXX | xfer XXXXX |    7s | elapsed   0.4 min
+[4/600] r<=15 # 3508       stop ResNet50-GTSRB  flat:X q= 300 r= 8.6 | aware XXXXX | xfer XXXXX |    7s | elapsed   0.6 min
+[5/600] r<=15 # 3508       stop CLIP-LP         flat:X q= 300 r= 9.2 | aware XXXXX | xfer XXXXX |    6s | elapsed   0.7 min
+[6/600] r<=15 # 3508       stop CLIP-ZS         flat:X q= 300 r= 8.7 | aware XXXXX | xfer XXXXX |    6s | elapsed   0.8 min
+[7/600] r<=15 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 7.1 | aware XXXXX | xfer XXXXX |    6s | elapsed   0.9 min
+[8/600] r<=15 # 6879       stop CLIP-LP         flat:X q= 300 r= 8.7 | aware XXXXX | xfer XXXXX |    8s | elapsed   1.0 min
+[9/600] r<=15 # 6879       stop CLIP-ZS         flat:X q= 300 r= 9.9 | aware XXXXX | xfer XXXXX |    8s | elapsed   1.1 min
+[10/600] r<=15 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 8.1 | aware XXXXX | xfer XXXXX |    7s | elapsed   1.3 min
+[11/600] r<=15 # 4548       stop CLIP-LP         flat:X q= 300 r= 9.3 | aware XXXXX | xfer XXXXX |    7s | elapsed   1.4 min
+=== RESUMED 2026-12-05 04:51:32 after power/thermal shutdown (12/600 units done before crash) ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 56191.36it/s]
+models loaded in 19s: ResNet50-GTSRB, CLIP-LP, CLIP-ZS
+  clean flat on subset: ResNet50-GTSRB  50/50 correct
+  clean flat on subset: CLIP-LP         49/50 correct  wrong: #11829 speed limit 30 km/h -> speed limit 80 km/h
+  clean flat on subset: CLIP-ZS         50/50 correct
+resuming: 12 (image, model, r_max) units already done
+[13/600] r<=15 # 2872       stop ResNet50-GTSRB  flat:X q= 300 r=11.8 | aware XXXXX | xfer XXXXX |    6s | elapsed   0.4 min
+[14/600] r<=15 # 2872       stop CLIP-LP         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.5 min
+[15/600] r<=15 # 2872       stop CLIP-ZS         flat:X q= 300 r=14.8 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.6 min
+[16/600] r<=15 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 7.6 | aware XXXXX | xfer XXXXX |    4s | elapsed   0.7 min
+[17/600] r<=15 # 9505         30 CLIP-LP         flat:X q= 300 r=10.3 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.8 min
+[18/600] r<=15 # 9505         30 CLIP-ZS         flat:X q= 300 r=13.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.9 min
+[19/600] r<=15 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r=11.8 | aware XXXXX | xfer XXXXX |    5s | elapsed   0.9 min
+[20/600] r<=15 # 5914         30 CLIP-LP         flat:X q= 300 r= 9.9 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.0 min
+[21/600] r<=15 # 5914         30 CLIP-ZS         flat:X q= 300 r= 9.5 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.1 min
+[22/600] r<=15 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 6.0 | aware XXXXX | xfer XXXXX |    4s | elapsed   1.2 min
+[23/600] r<=15 #11829         30 CLIP-LP         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.3 min
+[24/600] r<=15 #11829         30 CLIP-ZS         flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.4 min
+[25/600] r<=15 #10753         30 ResNet50-GTSRB  flat:X q= 300 r=14.2 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.5 min
+[26/600] r<=15 #10753         30 CLIP-LP         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.6 min
+[27/600] r<=15 #10753         30 CLIP-ZS         flat:X q= 300 r= 7.6 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.7 min
+[28/600] r<=15 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 9.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   1.8 min
+[29/600] r<=15 #11758         30 CLIP-LP         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   1.9 min
+[30/600] r<=15 #11758         30 CLIP-ZS         flat:X q= 300 r=12.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   2.0 min
+[31/600] r<=15 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 6.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   2.0 min
+[32/600] r<=15 # 9098         50 CLIP-LP         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    4s | elapsed   2.1 min
+[33/600] r<=15 # 9098         50 CLIP-ZS         flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   2.2 min
+[34/600] r<=15 # 8378         50 ResNet50-GTSRB  flat:X q= 300 r= 9.4 | aware XXXXX | xfer XXXXX |    4s | elapsed   2.2 min
+[35/600] r<=15 # 8378         50 CLIP-LP         flat:X q= 300 r=11.8 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.3 min
+[36/600] r<=15 # 8378         50 CLIP-ZS         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.4 min
+[37/600] r<=15 #10403         50 ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.5 min
+[38/600] r<=15 #10403         50 CLIP-LP         flat:X q= 300 r=14.5 | aware XXXXX | xfer XXXXX |    6s | elapsed   2.6 min
+[39/600] r<=15 #10403         50 CLIP-ZS         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.7 min
+[40/600] r<=15 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.8 min
+[41/600] r<=15 # 7161         50 CLIP-LP         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   2.9 min
+[42/600] r<=15 # 7161         50 CLIP-ZS         flat:X q= 300 r=10.3 | aware XXXXX | xfer XXXXX |    5s | elapsed   2.9 min
+[43/600] r<=15 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 5.6 | aware XXXXX | xfer XXXXX |    4s | elapsed   3.0 min
+[44/600] r<=15 #12343         50 CLIP-LP         flat:X q= 300 r= 7.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   3.1 min
+[45/600] r<=15 #12343         50 CLIP-ZS         flat:X q= 300 r= 8.9 | aware XXXXX | xfer XXXXX |    4s | elapsed   3.1 min
+[46/600] r<=15 # 6371   no entry ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   3.2 min
+[47/600] r<=15 # 6371   no entry CLIP-LP         flat:X q= 300 r=10.9 | aware XXXXX | xfer XXXXX |    6s | elapsed   3.3 min
+[48/600] r<=15 # 6371   no entry CLIP-ZS         flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   3.4 min
+[49/600] r<=15 #  388   no entry ResNet50-GTSRB  flat:X q= 300 r=10.3 | aware XXXXX | xfer XXXXX |    5s | elapsed   3.5 min
+[50/600] r<=15 #  388   no entry CLIP-LP         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   3.6 min
+[51/600] r<=15 #  388   no entry CLIP-ZS         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   3.7 min
+[52/600] r<=15 #11219   no entry ResNet50-GTSRB  flat:X q=1200 r= 9.0 | aware XXXXX | xfer XXXXX |   13s | elapsed   3.9 min
+[53/600] r<=15 #11219   no entry CLIP-LP         flat:X q= 300 r=13.7 | aware XXXXX | xfer XXXXX |    6s | elapsed   4.0 min
+[54/600] r<=15 #11219   no entry CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed   4.0 min
+[55/600] r<=15 #11139   no entry ResNet50-GTSRB  flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   4.1 min
+[56/600] r<=15 #11139   no entry CLIP-LP         flat:X q= 600 r=15.0 | aware XXXXX | xfer XXXXX |    7s | elapsed   4.2 min
+[57/600] r<=15 #11139   no entry CLIP-ZS         flat:X q= 300 r= 9.9 | aware XXXXX | xfer XXXXX |    4s | elapsed   4.3 min
+[58/600] r<=15 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   14s | elapsed   4.5 min
+[59/600] r<=15 # 1000   no entry CLIP-LP         flat:X q= 900 r= 2.4 | aware ..... | xfer X.... |   13s | elapsed   4.7 min
+[60/600] r<=15 # 1000   no entry CLIP-ZS         flat:X q= 300 r= 8.5 | aware XXXXX | xfer XXXXX |    6s | elapsed   4.8 min
+[61/600] r<=15 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r=12.6 | aware XXXXX | xfer XXXXX |    6s | elapsed   4.9 min
+[62/600] r<=15 # 3718 turn right CLIP-LP         flat:X q= 300 r= 8.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.0 min
+[63/600] r<=15 # 3718 turn right CLIP-ZS         flat:X q= 300 r=12.7 | aware XXXXX | xfer XXXXX |    6s | elapsed   5.1 min
+[64/600] r<=15 # 1297 turn right ResNet50-GTSRB  flat:X q= 300 r=10.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.2 min
+[65/600] r<=15 # 1297 turn right CLIP-LP         flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    4s | elapsed   5.3 min
+[66/600] r<=15 # 1297 turn right CLIP-ZS         flat:X q= 300 r=13.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.4 min
+[67/600] r<=15 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.4 min
+[68/600] r<=15 #11544 turn right CLIP-LP         flat:X q= 300 r=13.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.5 min
+[69/600] r<=15 #11544 turn right CLIP-ZS         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   5.6 min
+[70/600] r<=15 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r=10.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.7 min
+[71/600] r<=15 # 9799 turn right CLIP-LP         flat:X q= 300 r= 9.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.8 min
+[72/600] r<=15 # 9799 turn right CLIP-ZS         flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   5.9 min
+[73/600] r<=15 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r=10.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.0 min
+[74/600] r<=15 #12626 turn right CLIP-LP         flat:X q= 300 r=11.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.0 min
+[75/600] r<=15 #12626 turn right CLIP-ZS         flat:X q= 300 r= 7.5 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.1 min
+[76/600] r<=15 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r=14.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.2 min
+[77/600] r<=15 #11137 keep right CLIP-LP         flat:X q= 300 r= 6.4 | aware XXXXX | xfer XXXXX |    4s | elapsed   6.3 min
+[78/600] r<=15 #11137 keep right CLIP-ZS         flat:X q= 300 r=13.9 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.3 min
+[79/600] r<=15 # 5617 keep right ResNet50-GTSRB  flat:X q= 300 r= 8.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.4 min
+[80/600] r<=15 # 5617 keep right CLIP-LP         flat:X q= 300 r=10.9 | aware XXXXX | xfer XXXXX |    4s | elapsed   6.5 min
+[81/600] r<=15 # 5617 keep right CLIP-ZS         flat:X q= 300 r=11.5 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.6 min
+[82/600] r<=15 # 6712 keep right ResNet50-GTSRB  flat:X q= 300 r=12.9 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.7 min
+[83/600] r<=15 # 6712 keep right CLIP-LP         flat:X q= 300 r= 7.3 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.8 min
+[84/600] r<=15 # 6712 keep right CLIP-ZS         flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    5s | elapsed   6.8 min
+[85/600] r<=15 # 4097 keep right ResNet50-GTSRB  flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   6.9 min
+[86/600] r<=15 # 4097 keep right CLIP-LP         flat:X q= 300 r=12.6 | aware XXXXX | xfer XXXXX |    5s | elapsed   7.0 min
+[87/600] r<=15 # 4097 keep right CLIP-ZS         flat:X q= 300 r=14.2 | aware XXXXX | xfer XXXXX |    6s | elapsed   7.1 min
+[88/600] r<=15 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed   7.2 min
+[89/600] r<=15 # 7207 keep right CLIP-LP         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed   7.2 min
+[90/600] r<=15 # 7207 keep right CLIP-ZS         flat:X q= 300 r=11.9 | aware XXXXX | xfer XXXXX |    4s | elapsed   7.3 min
+[91/600] r<=15 #11102      yield ResNet50-GTSRB  flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    4s | elapsed   7.4 min
+[92/600] r<=15 #11102      yield CLIP-LP         flat:X q= 300 r=12.3 | aware XXXXX | xfer XXXXX |    5s | elapsed   7.5 min
+[93/600] r<=15 #11102      yield CLIP-ZS         flat:X q= 300 r=12.7 | aware XXXXX | xfer XXXXX |    4s | elapsed   7.5 min
+[94/600] r<=15 # 9823      yield ResNet50-GTSRB  flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    5s | elapsed   7.6 min
+[95/600] r<=15 # 9823      yield CLIP-LP         flat:X q= 300 r=13.3 | aware XXXXX | xfer XXXXX |    6s | elapsed   7.7 min
+[96/600] r<=15 # 9823      yield CLIP-ZS         flat:X q= 300 r= 8.8 | aware XXXXX | xfer XXXXX |    5s | elapsed   7.8 min
+[97/600] r<=15 # 5897      yield ResNet50-GTSRB  flat:X q= 300 r=10.7 | aware XXXXX | xfer XXXXX |    4s | elapsed   7.9 min
+[98/600] r<=15 # 5897      yield CLIP-LP         flat:X q= 300 r=12.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   7.9 min
+[99/600] r<=15 # 5897      yield CLIP-ZS         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.0 min
+[100/600] r<=15 # 1930      yield ResNet50-GTSRB  flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    4s | elapsed   8.1 min
+[101/600] r<=15 # 1930      yield CLIP-LP         flat:X q= 300 r= 7.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.2 min
+[102/600] r<=15 # 1930      yield CLIP-ZS         flat:X q= 300 r=14.8 | aware XXXXX | xfer XXXXX |    4s | elapsed   8.2 min
+[103/600] r<=15 #10846      yield ResNet50-GTSRB  flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.3 min
+[104/600] r<=15 #10846      yield CLIP-LP         flat:X q= 300 r= 8.7 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.4 min
+[105/600] r<=15 #10846      yield CLIP-ZS         flat:X q= 300 r= 9.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.5 min
+[106/600] r<=15 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    4s | elapsed   8.6 min
+[107/600] r<=15 # 8590    caution CLIP-LP         flat:X q= 300 r=14.0 | aware XXXXX | xfer XXXXX |    6s | elapsed   8.6 min
+[108/600] r<=15 # 8590    caution CLIP-ZS         flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    4s | elapsed   8.7 min
+[109/600] r<=15 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 9.5 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.8 min
+[110/600] r<=15 # 2974    caution CLIP-LP         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    5s | elapsed   8.9 min
+[111/600] r<=15 # 2974    caution CLIP-ZS         flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    5s | elapsed   9.0 min
+[112/600] r<=15 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed   9.2 min
+[113/600] r<=15 #10320    caution CLIP-LP         flat:X q= 300 r=11.9 | aware XXXXX | xfer XXXXX |    4s | elapsed   9.2 min
+[114/600] r<=15 #10320    caution CLIP-ZS         flat:X q= 300 r=12.9 | aware XXXXX | xfer XXXXX |    5s | elapsed   9.3 min
+[115/600] r<=15 # 7196    caution ResNet50-GTSRB  flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    4s | elapsed   9.4 min
+[116/600] r<=15 # 7196    caution CLIP-LP         flat:X q= 300 r=10.3 | aware XXXXX | xfer XXXXX |    4s | elapsed   9.5 min
+[117/600] r<=15 # 7196    caution CLIP-ZS         flat:X q= 300 r=12.0 | aware XXXXX | xfer XXX.. |    4s | elapsed   9.5 min
+[118/600] r<=15 # 7797    caution ResNet50-GTSRB  flat:X q= 300 r=13.9 | aware XXXXX | xfer XXXXX |    5s | elapsed   9.6 min
+[119/600] r<=15 # 7797    caution CLIP-LP         flat:X q= 300 r= 5.2 | aware XXXXX | xfer XXXXX |    4s | elapsed   9.7 min
+[120/600] r<=15 # 7797    caution CLIP-ZS         flat:X q= 300 r= 4.4 | aware XXXXX | xfer XXXXX |    4s | elapsed   9.7 min
+[121/600] r<=15 #  398         70 ResNet50-GTSRB  flat:X q= 300 r=14.7 | aware XXXXX | xfer XXXXX |    5s | elapsed   9.8 min
+[122/600] r<=15 #  398         70 CLIP-LP         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed   9.9 min
+[123/600] r<=15 #  398         70 CLIP-ZS         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.0 min
+[124/600] r<=15 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 7.4 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.1 min
+[125/600] r<=15 # 4862         70 CLIP-LP         flat:X q= 300 r= 7.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  10.1 min
+[126/600] r<=15 # 4862         70 CLIP-ZS         flat:X q= 300 r=15.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  10.2 min
+[127/600] r<=15 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 9.3 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.3 min
+[128/600] r<=15 # 7914         70 CLIP-LP         flat:X q= 300 r=12.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.4 min
+[129/600] r<=15 # 7914         70 CLIP-ZS         flat:X q= 300 r=12.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.5 min
+[130/600] r<=15 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r=12.9 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.5 min
+[131/600] r<=15 # 6795         70 CLIP-LP         flat:X q= 300 r=11.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.6 min
+[132/600] r<=15 # 6795         70 CLIP-ZS         flat:X q= 300 r=11.4 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.7 min
+[133/600] r<=15 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 8.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  10.8 min
+[134/600] r<=15 #11944         70 CLIP-LP         flat:X q= 300 r=10.5 | aware XXXXX | xfer XXXXX |    5s | elapsed  10.9 min
+[135/600] r<=15 #11944         70 CLIP-ZS         flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    4s | elapsed  10.9 min
+[136/600] r<=15 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 6.4 | aware XXXXX | xfer XXXXX |    4s | elapsed  11.0 min
+[137/600] r<=15 # 4843         60 CLIP-LP         flat:X q= 300 r=13.2 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.1 min
+[138/600] r<=15 # 4843         60 CLIP-ZS         flat:X q= 300 r= 9.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  11.1 min
+[139/600] r<=15 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r=12.8 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.2 min
+[140/600] r<=15 # 4589         60 CLIP-LP         flat:X q= 300 r= 6.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  11.3 min
+[141/600] r<=15 # 4589         60 CLIP-ZS         flat:X q= 300 r=11.7 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.4 min
+[142/600] r<=15 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 6.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  11.4 min
+[143/600] r<=15 # 5136         60 CLIP-LP         flat:X q= 300 r=12.2 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.5 min
+[144/600] r<=15 # 5136         60 CLIP-ZS         flat:X q= 300 r=14.1 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.6 min
+[145/600] r<=15 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  11.7 min
+[146/600] r<=15 #12589         60 CLIP-LP         flat:X q= 300 r= 9.7 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.8 min
+[147/600] r<=15 #12589         60 CLIP-ZS         flat:X q= 300 r= 9.1 | aware XXXXX | xfer XXXXX |    5s | elapsed  11.9 min
+[148/600] r<=15 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 7.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  11.9 min
+[149/600] r<=15 # 7338         60 CLIP-LP         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    5s | elapsed  12.0 min
+[150/600] r<=15 # 7338         60 CLIP-ZS         flat:X q= 300 r=10.8 | aware XXXXX | xfer XXXXX |    5s | elapsed  12.1 min
+[151/600] r<=3 #  686       stop ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  12.3 min
+[152/600] r<=3 #  686       stop CLIP-LP         flat:. q=1500 r= 2.2 | aware XXXXX | xfer ..... |    5s | elapsed  12.4 min
+[153/600] r<=3 #  686       stop CLIP-ZS         flat:X q= 600 r= 1.7 | aware XX... | xfer XX... |   11s | elapsed  12.6 min
+[154/600] r<=3 # 3508       stop ResNet50-GTSRB  flat:. q=1500 r= 3.0 | aware ..... | xfer ..... |   14s | elapsed  12.8 min
+[155/600] r<=3 # 3508       stop CLIP-LP         flat:. q=1500 r= 1.9 | aware ..... | xfer ..... |   13s | elapsed  13.0 min
+[156/600] r<=3 # 3508       stop CLIP-ZS         flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  13.1 min
+[157/600] r<=3 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  13.1 min
+[158/600] r<=3 # 6879       stop CLIP-LP         flat:X q= 300 r= 1.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  13.2 min
+[159/600] r<=3 # 6879       stop CLIP-ZS         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  13.3 min
+[160/600] r<=3 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 2.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  13.3 min
+[161/600] r<=3 # 4548       stop CLIP-LP         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  13.4 min
+[162/600] r<=3 # 4548       stop CLIP-ZS         flat:X q= 600 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  13.4 min
+[163/600] r<=3 # 2872       stop ResNet50-GTSRB  flat:. q=1500 r= 3.0 | aware ..... | xfer ..... |   14s | elapsed  13.7 min
+[164/600] r<=3 # 2872       stop CLIP-LP         flat:. q=1500 r= 3.0 | aware .XX.. | xfer ..... |   13s | elapsed  13.9 min
+[165/600] r<=3 # 2872       stop CLIP-ZS         flat:X q= 600 r= 1.9 | aware XX... | xfer ..... |   11s | elapsed  14.1 min
+[166/600] r<=3 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XX... | xfer XXXXX |    9s | elapsed  14.2 min
+[167/600] r<=3 # 9505         30 CLIP-LP         flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXX. |    3s | elapsed  14.3 min
+[168/600] r<=3 # 9505         30 CLIP-ZS         flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.3 min
+[169/600] r<=3 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.4 min
+[170/600] r<=3 # 5914         30 CLIP-LP         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.4 min
+[171/600] r<=3 # 5914         30 CLIP-ZS         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.5 min
+[172/600] r<=3 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.5 min
+[173/600] r<=3 #11829         30 CLIP-LP         flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.6 min
+[174/600] r<=3 #11829         30 CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.6 min
+[175/600] r<=3 #10753         30 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.6 min
+[176/600] r<=3 #10753         30 CLIP-LP         flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  14.7 min
+[177/600] r<=3 #10753         30 CLIP-ZS         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  14.8 min
+[178/600] r<=3 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  14.8 min
+[179/600] r<=3 #11758         30 CLIP-LP         flat:X q= 300 r= 1.0 | aware XXXXX | xfer X.... |    6s | elapsed  14.9 min
+[180/600] r<=3 #11758         30 CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.0 min
+[181/600] r<=3 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 1.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.0 min
+[182/600] r<=3 # 9098         50 CLIP-LP         flat:X q= 300 r= 1.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.1 min
+[183/600] r<=3 # 9098         50 CLIP-ZS         flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.1 min
+[184/600] r<=3 # 8378         50 ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..XXX | xfer ..... |   13s | elapsed  15.3 min
+[185/600] r<=3 # 8378         50 CLIP-LP         flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.4 min
+[186/600] r<=3 # 8378         50 CLIP-ZS         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXX. |    3s | elapsed  15.4 min
+[187/600] r<=3 #10403         50 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.5 min
+[188/600] r<=3 #10403         50 CLIP-LP         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.5 min
+[189/600] r<=3 #10403         50 CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.6 min
+[190/600] r<=3 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.6 min
+[191/600] r<=3 # 7161         50 CLIP-LP         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.7 min
+[192/600] r<=3 # 7161         50 CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.7 min
+[193/600] r<=3 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.8 min
+[194/600] r<=3 #12343         50 CLIP-LP         flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.8 min
+[195/600] r<=3 #12343         50 CLIP-ZS         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  15.9 min
+[196/600] r<=3 # 6371   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.4 | aware ..... | xfer ..... |   13s | elapsed  16.1 min
+[197/600] r<=3 # 6371   no entry CLIP-LP         flat:X q= 300 r= 2.7 | aware XXXX. | xfer X.... |    5s | elapsed  16.2 min
+[198/600] r<=3 # 6371   no entry CLIP-ZS         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  16.2 min
+[199/600] r<=3 #  388   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  16.4 min
+[200/600] r<=3 #  388   no entry CLIP-LP         flat:X q= 600 r= 1.3 | aware ..XXX | xfer ..... |    8s | elapsed  16.5 min
+[201/600] r<=3 #  388   no entry CLIP-ZS         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  16.6 min
+[202/600] r<=3 #11219   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  16.8 min
+[203/600] r<=3 #11219   no entry CLIP-LP         flat:. q=1500 r= 2.0 | aware ..... | xfer ..... |   13s | elapsed  17.0 min
+[204/600] r<=3 #11219   no entry CLIP-ZS         flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.1 min
+[205/600] r<=3 #11139   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   14s | elapsed  17.3 min
+[206/600] r<=3 #11139   no entry CLIP-LP         flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  17.5 min
+[207/600] r<=3 #11139   no entry CLIP-ZS         flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  17.6 min
+[208/600] r<=3 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   14s | elapsed  17.8 min
+[209/600] r<=3 # 1000   no entry CLIP-LP         flat:. q=1500 r= 2.3 | aware X.... | xfer ..... |   12s | elapsed  18.0 min
+[210/600] r<=3 # 1000   no entry CLIP-ZS         flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.1 min
+[211/600] r<=3 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  18.1 min
+[212/600] r<=3 # 3718 turn right CLIP-LP         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.2 min
+[213/600] r<=3 # 3718 turn right CLIP-ZS         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.2 min
+[214/600] r<=3 # 1297 turn right ResNet50-GTSRB  flat:X q= 900 r= 3.0 | aware XXXXX | xfer XXXXX |    8s | elapsed  18.4 min
+[215/600] r<=3 # 1297 turn right CLIP-LP         flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXX. |    3s | elapsed  18.4 min
+[216/600] r<=3 # 1297 turn right CLIP-ZS         flat:X q= 300 r= 1.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.5 min
+[217/600] r<=3 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.5 min
+[218/600] r<=3 #11544 turn right CLIP-LP         flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.6 min
+[219/600] r<=3 #11544 turn right CLIP-ZS         flat:X q= 300 r= 2.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.6 min
+[220/600] r<=3 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.6 min
+[221/600] r<=3 # 9799 turn right CLIP-LP         flat:X q= 300 r= 2.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.7 min
+[222/600] r<=3 # 9799 turn right CLIP-ZS         flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.7 min
+[223/600] r<=3 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.8 min
+[224/600] r<=3 #12626 turn right CLIP-LP         flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.8 min
+[225/600] r<=3 #12626 turn right CLIP-ZS         flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.9 min
+[226/600] r<=3 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  18.9 min
+[227/600] r<=3 #11137 keep right CLIP-LP         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  19.0 min
+[228/600] r<=3 #11137 keep right CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  19.0 min
+[229/600] r<=3 # 5617 keep right ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  19.2 min
+[230/600] r<=3 # 5617 keep right CLIP-LP         flat:X q= 300 r= 2.0 | aware XXXXX | xfer ..... |    3s | elapsed  19.3 min
+[231/600] r<=3 # 5617 keep right CLIP-ZS         flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  19.3 min
+[232/600] r<=3 # 6712 keep right ResNet50-GTSRB  flat:. q=1500 r= 2.0 | aware ..... | xfer ..... |   13s | elapsed  19.6 min
+[233/600] r<=3 # 6712 keep right CLIP-LP         flat:X q= 600 r= 1.9 | aware XXXXX | xfer XXXX. |    4s | elapsed  19.6 min
+[234/600] r<=3 # 6712 keep right CLIP-ZS         flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  19.7 min
+[235/600] r<=3 # 4097 keep right ResNet50-GTSRB  flat:X q= 900 r= 2.7 | aware XXXXX | xfer X.... |    9s | elapsed  19.8 min
+[236/600] r<=3 # 4097 keep right CLIP-LP         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  19.9 min
+[237/600] r<=3 # 4097 keep right CLIP-ZS         flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  19.9 min
+[238/600] r<=3 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  20.0 min
+[239/600] r<=3 # 7207 keep right CLIP-LP         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.1 min
+[240/600] r<=3 # 7207 keep right CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.1 min
+[241/600] r<=3 #11102      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  20.3 min
+[242/600] r<=3 #11102      yield CLIP-LP         flat:X q= 600 r= 2.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.4 min
+[243/600] r<=3 #11102      yield CLIP-ZS         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.4 min
+[244/600] r<=3 # 9823      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  20.7 min
+[245/600] r<=3 # 9823      yield CLIP-LP         flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.7 min
+[246/600] r<=3 # 9823      yield CLIP-ZS         flat:X q= 300 r= 1.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  20.7 min
+[247/600] r<=3 # 5897      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  21.0 min
+[248/600] r<=3 # 5897      yield CLIP-LP         flat:X q= 300 r= 1.6 | aware XXXXX | xfer ..... |    8s | elapsed  21.1 min
+[249/600] r<=3 # 5897      yield CLIP-ZS         flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.1 min
+[250/600] r<=3 # 1930      yield ResNet50-GTSRB  flat:. q=1500 r= 2.1 | aware ..... | xfer ..... |   13s | elapsed  21.4 min
+[251/600] r<=3 # 1930      yield CLIP-LP         flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.4 min
+[252/600] r<=3 # 1930      yield CLIP-ZS         flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.5 min
+[253/600] r<=3 #10846      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  21.7 min
+[254/600] r<=3 #10846      yield CLIP-LP         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXX. |    3s | elapsed  21.7 min
+[255/600] r<=3 #10846      yield CLIP-ZS         flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.8 min
+[256/600] r<=3 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.8 min
+[257/600] r<=3 # 8590    caution CLIP-LP         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.9 min
+[258/600] r<=3 # 8590    caution CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  21.9 min
+[259/600] r<=3 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  22.0 min
+[260/600] r<=3 # 2974    caution CLIP-LP         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.0 min
+[261/600] r<=3 # 2974    caution CLIP-ZS         flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.1 min
+[262/600] r<=3 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  22.3 min
+[263/600] r<=3 #10320    caution CLIP-LP         flat:X q= 300 r= 1.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.3 min
+[264/600] r<=3 #10320    caution CLIP-ZS         flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.4 min
+[265/600] r<=3 # 7196    caution ResNet50-GTSRB  flat:X q= 600 r= 2.6 | aware XXXXX | xfer XXXXX |    5s | elapsed  22.5 min
+[266/600] r<=3 # 7196    caution CLIP-LP         flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.5 min
+[267/600] r<=3 # 7196    caution CLIP-ZS         flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXX.. |    3s | elapsed  22.6 min
+[268/600] r<=3 # 7797    caution ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XX.XX |    4s | elapsed  22.6 min
+[269/600] r<=3 # 7797    caution CLIP-LP         flat:X q= 300 r= 2.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.7 min
+[270/600] r<=3 # 7797    caution CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.7 min
+[271/600] r<=3 #  398         70 ResNet50-GTSRB  flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.8 min
+[272/600] r<=3 #  398         70 CLIP-LP         flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.8 min
+[273/600] r<=3 #  398         70 CLIP-ZS         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.9 min
+[274/600] r<=3 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  22.9 min
+[275/600] r<=3 # 4862         70 CLIP-LP         flat:X q= 300 r= 2.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.0 min
+[276/600] r<=3 # 4862         70 CLIP-ZS         flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.0 min
+[277/600] r<=3 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.1 min
+[278/600] r<=3 # 7914         70 CLIP-LP         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.1 min
+[279/600] r<=3 # 7914         70 CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.2 min
+[280/600] r<=3 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r= 1.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.2 min
+[281/600] r<=3 # 6795         70 CLIP-LP         flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.3 min
+[282/600] r<=3 # 6795         70 CLIP-ZS         flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.3 min
+[283/600] r<=3 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.4 min
+[284/600] r<=3 #11944         70 CLIP-LP         flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.4 min
+[285/600] r<=3 #11944         70 CLIP-ZS         flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.5 min
+[286/600] r<=3 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.5 min
+[287/600] r<=3 # 4843         60 CLIP-LP         flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.6 min
+[288/600] r<=3 # 4843         60 CLIP-ZS         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.6 min
+[289/600] r<=3 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  23.7 min
+[290/600] r<=3 # 4589         60 CLIP-LP         flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.7 min
+[291/600] r<=3 # 4589         60 CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.8 min
+[292/600] r<=3 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 2.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.8 min
+[293/600] r<=3 # 5136         60 CLIP-LP         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.9 min
+[294/600] r<=3 # 5136         60 CLIP-ZS         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  23.9 min
+[295/600] r<=3 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.0 min
+[296/600] r<=3 #12589         60 CLIP-LP         flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.0 min
+[297/600] r<=3 #12589         60 CLIP-ZS         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.1 min
+[298/600] r<=3 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 1.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.1 min
+[299/600] r<=3 # 7338         60 CLIP-LP         flat:X q= 300 r= 1.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.2 min
+[300/600] r<=3 # 7338         60 CLIP-ZS         flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  24.2 min
+[301/600] r<=5 #  686       stop ResNet50-GTSRB  flat:X q=1200 r= 5.0 | aware XXXXX | xfer XXXXX |   10s | elapsed  24.4 min
+[302/600] r<=5 #  686       stop CLIP-LP         flat:X q= 900 r= 5.0 | aware XXXXX | xfer ..... |    4s | elapsed  24.5 min
+[303/600] r<=5 #  686       stop CLIP-ZS         flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    7s | elapsed  24.6 min
+[304/600] r<=5 # 3508       stop ResNet50-GTSRB  flat:X q= 900 r= 5.0 | aware XXXXX | xfer XXXXX |    8s | elapsed  24.7 min
+[305/600] r<=5 # 3508       stop CLIP-LP         flat:X q= 300 r= 5.0 | aware XX... | xfer XX... |   11s | elapsed  24.9 min
+[306/600] r<=5 # 3508       stop CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  24.9 min
+[307/600] r<=5 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.0 min
+[308/600] r<=5 # 6879       stop CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.1 min
+[309/600] r<=5 # 6879       stop CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.1 min
+[310/600] r<=5 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.2 min
+[311/600] r<=5 # 4548       stop CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.2 min
+[312/600] r<=5 # 4548       stop CLIP-ZS         flat:X q= 300 r= 4.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.3 min
+[313/600] r<=5 # 2872       stop ResNet50-GTSRB  flat:X q= 900 r= 5.0 | aware XXXXX | xfer XXXXX |    9s | elapsed  25.4 min
+[314/600] r<=5 # 2872       stop CLIP-LP         flat:X q= 300 r= 4.7 | aware XXXXX | xfer XXXX. |    6s | elapsed  25.5 min
+[315/600] r<=5 # 2872       stop CLIP-ZS         flat:. q=1500 r= 2.9 | aware XXX.. | xfer ..... |   12s | elapsed  25.7 min
+[316/600] r<=5 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.8 min
+[317/600] r<=5 # 9505         30 CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.8 min
+[318/600] r<=5 # 9505         30 CLIP-ZS         flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.9 min
+[319/600] r<=5 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r= 3.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  25.9 min
+[320/600] r<=5 # 5914         30 CLIP-LP         flat:X q= 300 r= 4.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.0 min
+[321/600] r<=5 # 5914         30 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.0 min
+[322/600] r<=5 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.1 min
+[323/600] r<=5 #11829         30 CLIP-LP         flat:X q= 300 r= 3.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.1 min
+[324/600] r<=5 #11829         30 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.2 min
+[325/600] r<=5 #10753         30 ResNet50-GTSRB  flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.2 min
+[326/600] r<=5 #10753         30 CLIP-LP         flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.3 min
+[327/600] r<=5 #10753         30 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.3 min
+[328/600] r<=5 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.4 min
+[329/600] r<=5 #11758         30 CLIP-LP         flat:X q= 300 r= 4.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  26.5 min
+[330/600] r<=5 #11758         30 CLIP-ZS         flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.5 min
+[331/600] r<=5 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.6 min
+[332/600] r<=5 # 9098         50 CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.6 min
+[333/600] r<=5 # 9098         50 CLIP-ZS         flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.7 min
+[334/600] r<=5 # 8378         50 ResNet50-GTSRB  flat:X q= 600 r= 3.6 | aware XXXXX | xfer XXXXX |    7s | elapsed  26.8 min
+[335/600] r<=5 # 8378         50 CLIP-LP         flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.8 min
+[336/600] r<=5 # 8378         50 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.9 min
+[337/600] r<=5 #10403         50 ResNet50-GTSRB  flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  26.9 min
+[338/600] r<=5 #10403         50 CLIP-LP         flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.0 min
+[339/600] r<=5 #10403         50 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.0 min
+[340/600] r<=5 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.1 min
+[341/600] r<=5 # 7161         50 CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.1 min
+[342/600] r<=5 # 7161         50 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.2 min
+[343/600] r<=5 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 1.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.3 min
+[344/600] r<=5 #12343         50 CLIP-LP         flat:X q= 300 r= 3.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.3 min
+[345/600] r<=5 #12343         50 CLIP-ZS         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.4 min
+[346/600] r<=5 # 6371   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  27.6 min
+[347/600] r<=5 # 6371   no entry CLIP-LP         flat:X q= 300 r= 3.6 | aware XXXX. | xfer X.... |    6s | elapsed  27.7 min
+[348/600] r<=5 # 6371   no entry CLIP-ZS         flat:X q= 300 r= 3.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.7 min
+[349/600] r<=5 #  388   no entry ResNet50-GTSRB  flat:X q= 600 r= 5.0 | aware XXXXX | xfer XXXXX |    6s | elapsed  27.8 min
+[350/600] r<=5 #  388   no entry CLIP-LP         flat:X q= 300 r= 4.4 | aware XXXXX | xfer XXXXX |    4s | elapsed  27.9 min
+[351/600] r<=5 #  388   no entry CLIP-ZS         flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  27.9 min
+[352/600] r<=5 #11219   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  28.2 min
+[353/600] r<=5 #11219   no entry CLIP-LP         flat:X q= 900 r= 5.0 | aware XX.XX | xfer XXXXX |   10s | elapsed  28.3 min
+[354/600] r<=5 #11219   no entry CLIP-ZS         flat:X q= 300 r= 3.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  28.4 min
+[355/600] r<=5 #11139   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   14s | elapsed  28.6 min
+[356/600] r<=5 #11139   no entry CLIP-LP         flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  28.8 min
+[357/600] r<=5 #11139   no entry CLIP-ZS         flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  28.9 min
+[358/600] r<=5 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   14s | elapsed  29.1 min
+[359/600] r<=5 # 1000   no entry CLIP-LP         flat:X q= 900 r= 2.7 | aware XX... | xfer XX... |   11s | elapsed  29.3 min
+[360/600] r<=5 # 1000   no entry CLIP-ZS         flat:X q= 300 r= 2.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  29.4 min
+[361/600] r<=5 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.4 min
+[362/600] r<=5 # 3718 turn right CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.5 min
+[363/600] r<=5 # 3718 turn right CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  29.6 min
+[364/600] r<=5 # 1297 turn right ResNet50-GTSRB  flat:X q= 900 r= 4.0 | aware XXXXX | xfer XXXXX |   10s | elapsed  29.7 min
+[365/600] r<=5 # 1297 turn right CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  29.8 min
+[366/600] r<=5 # 1297 turn right CLIP-ZS         flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  29.8 min
+[367/600] r<=5 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  29.9 min
+[368/600] r<=5 #11544 turn right CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  29.9 min
+[369/600] r<=5 #11544 turn right CLIP-ZS         flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.0 min
+[370/600] r<=5 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.0 min
+[371/600] r<=5 # 9799 turn right CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.1 min
+[372/600] r<=5 # 9799 turn right CLIP-ZS         flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.1 min
+[373/600] r<=5 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r= 4.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.2 min
+[374/600] r<=5 #12626 turn right CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.2 min
+[375/600] r<=5 #12626 turn right CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.3 min
+[376/600] r<=5 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.3 min
+[377/600] r<=5 #11137 keep right CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.4 min
+[378/600] r<=5 #11137 keep right CLIP-ZS         flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.4 min
+[379/600] r<=5 # 5617 keep right ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  30.7 min
+[380/600] r<=5 # 5617 keep right CLIP-LP         flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.7 min
+[381/600] r<=5 # 5617 keep right CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  30.8 min
+[382/600] r<=5 # 6712 keep right ResNet50-GTSRB  flat:. q=1500 r= 3.0 | aware ..... | xfer ..... |   13s | elapsed  31.0 min
+[383/600] r<=5 # 6712 keep right CLIP-LP         flat:X q= 600 r= 5.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  31.0 min
+[384/600] r<=5 # 6712 keep right CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.1 min
+[385/600] r<=5 # 4097 keep right ResNet50-GTSRB  flat:X q= 300 r= 4.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.1 min
+[386/600] r<=5 # 4097 keep right CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.2 min
+[387/600] r<=5 # 4097 keep right CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.3 min
+[388/600] r<=5 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.3 min
+[389/600] r<=5 # 7207 keep right CLIP-LP         flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.4 min
+[390/600] r<=5 # 7207 keep right CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.4 min
+[391/600] r<=5 #11102      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  31.6 min
+[392/600] r<=5 #11102      yield CLIP-LP         flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.7 min
+[393/600] r<=5 #11102      yield CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  31.7 min
+[394/600] r<=5 # 9823      yield ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware XXXXX | xfer ..... |    9s | elapsed  31.9 min
+[395/600] r<=5 # 9823      yield CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.0 min
+[396/600] r<=5 # 9823      yield CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.0 min
+[397/600] r<=5 # 5897      yield ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.1 min
+[398/600] r<=5 # 5897      yield CLIP-LP         flat:X q= 900 r= 2.6 | aware XXXXX | xfer XXX.. |    6s | elapsed  32.1 min
+[399/600] r<=5 # 5897      yield CLIP-ZS         flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.2 min
+[400/600] r<=5 # 1930      yield ResNet50-GTSRB  flat:X q= 600 r= 5.0 | aware XXXXX | xfer XXXXX |    6s | elapsed  32.3 min
+[401/600] r<=5 # 1930      yield CLIP-LP         flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.4 min
+[402/600] r<=5 # 1930      yield CLIP-ZS         flat:X q= 300 r= 1.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.4 min
+[403/600] r<=5 #10846      yield ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.5 min
+[404/600] r<=5 #10846      yield CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.5 min
+[405/600] r<=5 #10846      yield CLIP-ZS         flat:X q= 300 r= 3.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.6 min
+[406/600] r<=5 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.6 min
+[407/600] r<=5 # 8590    caution CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.7 min
+[408/600] r<=5 # 8590    caution CLIP-ZS         flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.7 min
+[409/600] r<=5 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 3.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.8 min
+[410/600] r<=5 # 2974    caution CLIP-LP         flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.8 min
+[411/600] r<=5 # 2974    caution CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  32.9 min
+[412/600] r<=5 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  33.1 min
+[413/600] r<=5 #10320    caution CLIP-LP         flat:X q= 300 r= 2.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.1 min
+[414/600] r<=5 #10320    caution CLIP-ZS         flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.2 min
+[415/600] r<=5 # 7196    caution ResNet50-GTSRB  flat:X q= 600 r= 3.7 | aware XXXXX | xfer XXXXX |    6s | elapsed  33.3 min
+[416/600] r<=5 # 7196    caution CLIP-LP         flat:X q= 300 r= 3.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.3 min
+[417/600] r<=5 # 7196    caution CLIP-ZS         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXX. |    3s | elapsed  33.4 min
+[418/600] r<=5 # 7797    caution ResNet50-GTSRB  flat:X q= 600 r= 4.7 | aware XXXXX | xfer XXXXX |    6s | elapsed  33.5 min
+[419/600] r<=5 # 7797    caution CLIP-LP         flat:X q= 300 r= 3.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.5 min
+[420/600] r<=5 # 7797    caution CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.6 min
+[421/600] r<=5 #  398         70 ResNet50-GTSRB  flat:X q= 300 r= 4.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.6 min
+[422/600] r<=5 #  398         70 CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.7 min
+[423/600] r<=5 #  398         70 CLIP-ZS         flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.7 min
+[424/600] r<=5 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.8 min
+[425/600] r<=5 # 4862         70 CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.8 min
+[426/600] r<=5 # 4862         70 CLIP-ZS         flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.9 min
+[427/600] r<=5 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  33.9 min
+[428/600] r<=5 # 7914         70 CLIP-LP         flat:X q= 300 r= 4.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.0 min
+[429/600] r<=5 # 7914         70 CLIP-ZS         flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.0 min
+[430/600] r<=5 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.1 min
+[431/600] r<=5 # 6795         70 CLIP-LP         flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.2 min
+[432/600] r<=5 # 6795         70 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.2 min
+[433/600] r<=5 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.3 min
+[434/600] r<=5 #11944         70 CLIP-LP         flat:X q= 300 r= 2.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.3 min
+[435/600] r<=5 #11944         70 CLIP-ZS         flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.4 min
+[436/600] r<=5 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.4 min
+[437/600] r<=5 # 4843         60 CLIP-LP         flat:X q= 300 r= 3.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.5 min
+[438/600] r<=5 # 4843         60 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.5 min
+[439/600] r<=5 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  34.6 min
+[440/600] r<=5 # 4589         60 CLIP-LP         flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.6 min
+[441/600] r<=5 # 4589         60 CLIP-ZS         flat:X q= 300 r= 4.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.7 min
+[442/600] r<=5 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 2.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.8 min
+[443/600] r<=5 # 5136         60 CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.8 min
+[444/600] r<=5 # 5136         60 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.9 min
+[445/600] r<=5 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  34.9 min
+[446/600] r<=5 #12589         60 CLIP-LP         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  35.0 min
+[447/600] r<=5 #12589         60 CLIP-ZS         flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  35.0 min
+[448/600] r<=5 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 1.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  35.1 min
+[449/600] r<=5 # 7338         60 CLIP-LP         flat:X q= 300 r= 3.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  35.1 min
+[450/600] r<=5 # 7338         60 CLIP-ZS         flat:X q= 300 r= 3.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  35.2 min
+[451/600] r<=7 #  686       stop ResNet50-GTSRB  flat:X q= 600 r= 6.4 | aware XXXXX | xfer XXXXX |    5s | elapsed  35.2 min
+[452/600] r<=7 #  686       stop CLIP-LP         flat:X q= 300 r= 1.7 | aware XXXXX | xfer X.... |    3s | elapsed  35.3 min
+[453/600] r<=7 #  686       stop CLIP-ZS         flat:X q= 300 r= 6.1 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.4 min
+[454/600] r<=7 # 3508       stop ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.4 min
+[455/600] r<=7 # 3508       stop CLIP-LP         flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.5 min
+[456/600] r<=7 # 3508       stop CLIP-ZS         flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.6 min
+[457/600] r<=7 # 6879       stop ResNet50-GTSRB  flat:X q= 300 r= 6.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.6 min
+[458/600] r<=7 # 6879       stop CLIP-LP         flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.7 min
+[459/600] r<=7 # 6879       stop CLIP-ZS         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.7 min
+[460/600] r<=7 # 4548       stop ResNet50-GTSRB  flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.8 min
+[461/600] r<=7 # 4548       stop CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.9 min
+[462/600] r<=7 # 4548       stop CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  35.9 min
+[463/600] r<=7 # 2872       stop ResNet50-GTSRB  flat:X q= 900 r= 7.0 | aware XXXXX | xfer XXXXX |    9s | elapsed  36.1 min
+[464/600] r<=7 # 2872       stop CLIP-LP         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXX.. |    4s | elapsed  36.1 min
+[465/600] r<=7 # 2872       stop CLIP-ZS         flat:X q=1500 r= 7.0 | aware X.XXX | xfer XXXXX |   12s | elapsed  36.3 min
+[466/600] r<=7 # 9505         30 ResNet50-GTSRB  flat:X q= 300 r= 6.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  36.4 min
+[467/600] r<=7 # 9505         30 CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  36.5 min
+[468/600] r<=7 # 9505         30 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  36.5 min
+[469/600] r<=7 # 5914         30 ResNet50-GTSRB  flat:X q= 300 r= 6.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  36.6 min
+[470/600] r<=7 # 5914         30 CLIP-LP         flat:X q= 300 r= 3.9 | aware XXXXX | xfer XXXX. |    3s | elapsed  36.6 min
+[471/600] r<=7 # 5914         30 CLIP-ZS         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  36.7 min
+[472/600] r<=7 #11829         30 ResNet50-GTSRB  flat:X q= 300 r= 4.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  36.7 min
+[473/600] r<=7 #11829         30 CLIP-LP         flat:X q= 300 r= 3.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  36.8 min
+[474/600] r<=7 #11829         30 CLIP-ZS         flat:X q= 300 r= 4.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  36.9 min
+[475/600] r<=7 #10753         30 ResNet50-GTSRB  flat:X q= 300 r= 4.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  36.9 min
+[476/600] r<=7 #10753         30 CLIP-LP         flat:X q= 300 r= 4.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.0 min
+[477/600] r<=7 #10753         30 CLIP-ZS         flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.0 min
+[478/600] r<=7 #11758         30 ResNet50-GTSRB  flat:X q= 300 r= 5.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  37.1 min
+[479/600] r<=7 #11758         30 CLIP-LP         flat:X q= 300 r= 5.9 | aware XXXXX | xfer XXXX. |    3s | elapsed  37.1 min
+[480/600] r<=7 #11758         30 CLIP-ZS         flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.2 min
+[481/600] r<=7 # 9098         50 ResNet50-GTSRB  flat:X q= 300 r= 6.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  37.3 min
+[482/600] r<=7 # 9098         50 CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  37.3 min
+[483/600] r<=7 # 9098         50 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.4 min
+[484/600] r<=7 # 8378         50 ResNet50-GTSRB  flat:X q= 600 r= 4.4 | aware XXXXX | xfer XXXXX |    6s | elapsed  37.5 min
+[485/600] r<=7 # 8378         50 CLIP-LP         flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  37.5 min
+[486/600] r<=7 # 8378         50 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.6 min
+[487/600] r<=7 #10403         50 ResNet50-GTSRB  flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.7 min
+[488/600] r<=7 #10403         50 CLIP-LP         flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  37.7 min
+[489/600] r<=7 #10403         50 CLIP-ZS         flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.8 min
+[490/600] r<=7 # 7161         50 ResNet50-GTSRB  flat:X q= 300 r= 5.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.8 min
+[491/600] r<=7 # 7161         50 CLIP-LP         flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.9 min
+[492/600] r<=7 # 7161         50 CLIP-ZS         flat:X q= 300 r= 5.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  37.9 min
+[493/600] r<=7 #12343         50 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  38.0 min
+[494/600] r<=7 #12343         50 CLIP-LP         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  38.1 min
+[495/600] r<=7 #12343         50 CLIP-ZS         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  38.1 min
+[496/600] r<=7 # 6371   no entry ResNet50-GTSRB  flat:X q=1500 r= 6.8 | aware XXXXX | xfer XXXXX |   13s | elapsed  38.3 min
+[497/600] r<=7 # 6371   no entry CLIP-LP         flat:X q= 300 r= 4.5 | aware XXXXX | xfer X.... |    5s | elapsed  38.4 min
+[498/600] r<=7 # 6371   no entry CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.5 min
+[499/600] r<=7 #  388   no entry ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  38.5 min
+[500/600] r<=7 #  388   no entry CLIP-LP         flat:X q= 300 r= 5.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  38.6 min
+[501/600] r<=7 #  388   no entry CLIP-ZS         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  38.6 min
+[502/600] r<=7 #11219   no entry ResNet50-GTSRB  flat:X q=1200 r= 7.0 | aware XXXXX | xfer XXXXX |   11s | elapsed  38.8 min
+[503/600] r<=7 #11219   no entry CLIP-LP         flat:X q= 600 r= 5.6 | aware XXXX. | xfer XXXXX |    7s | elapsed  38.9 min
+[504/600] r<=7 #11219   no entry CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  39.0 min
+[505/600] r<=7 #11139   no entry ResNet50-GTSRB  flat:X q=1200 r= 7.0 | aware XXXXX | xfer XXXXX |   11s | elapsed  39.2 min
+[506/600] r<=7 #11139   no entry CLIP-LP         flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  39.4 min
+[507/600] r<=7 #11139   no entry CLIP-ZS         flat:X q= 300 r= 3.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  39.5 min
+[508/600] r<=7 # 1000   no entry ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   14s | elapsed  39.7 min
+[509/600] r<=7 # 1000   no entry CLIP-LP         flat:X q= 900 r= 4.7 | aware ..... | xfer ..... |   12s | elapsed  39.9 min
+[510/600] r<=7 # 1000   no entry CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.0 min
+[511/600] r<=7 # 3718 turn right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.0 min
+[512/600] r<=7 # 3718 turn right CLIP-LP         flat:X q= 300 r= 6.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.1 min
+[513/600] r<=7 # 3718 turn right CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.2 min
+[514/600] r<=7 # 1297 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    8s | elapsed  40.3 min
+[515/600] r<=7 # 1297 turn right CLIP-LP         flat:X q= 300 r= 4.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  40.4 min
+[516/600] r<=7 # 1297 turn right CLIP-ZS         flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  40.4 min
+[517/600] r<=7 #11544 turn right ResNet50-GTSRB  flat:X q= 300 r= 3.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  40.5 min
+[518/600] r<=7 #11544 turn right CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  40.5 min
+[519/600] r<=7 #11544 turn right CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.6 min
+[520/600] r<=7 # 9799 turn right ResNet50-GTSRB  flat:X q= 300 r= 5.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.6 min
+[521/600] r<=7 # 9799 turn right CLIP-LP         flat:X q= 300 r= 5.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  40.7 min
+[522/600] r<=7 # 9799 turn right CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  40.8 min
+[523/600] r<=7 #12626 turn right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.8 min
+[524/600] r<=7 #12626 turn right CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  40.9 min
+[525/600] r<=7 #12626 turn right CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  40.9 min
+[526/600] r<=7 #11137 keep right ResNet50-GTSRB  flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  41.0 min
+[527/600] r<=7 #11137 keep right CLIP-LP         flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  41.0 min
+[528/600] r<=7 #11137 keep right CLIP-ZS         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  41.1 min
+[529/600] r<=7 # 5617 keep right ResNet50-GTSRB  flat:X q= 600 r= 6.4 | aware XXXXX | xfer XXXXX |    6s | elapsed  41.2 min
+[530/600] r<=7 # 5617 keep right CLIP-LP         flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  41.3 min
+[531/600] r<=7 # 5617 keep right CLIP-ZS         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.3 min
+[532/600] r<=7 # 6712 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.4 min
+[533/600] r<=7 # 6712 keep right CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.4 min
+[534/600] r<=7 # 6712 keep right CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.5 min
+[535/600] r<=7 # 4097 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.6 min
+[536/600] r<=7 # 4097 keep right CLIP-LP         flat:X q= 300 r= 5.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.6 min
+[537/600] r<=7 # 4097 keep right CLIP-ZS         flat:X q= 300 r= 6.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.7 min
+[538/600] r<=7 # 7207 keep right ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.7 min
+[539/600] r<=7 # 7207 keep right CLIP-LP         flat:X q= 300 r= 5.4 | aware XXXXX | xfer XXXXX |    3s | elapsed  41.8 min
+[540/600] r<=7 # 7207 keep right CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  41.9 min
+[541/600] r<=7 #11102      yield ResNet50-GTSRB  flat:X q= 900 r= 7.0 | aware XXXXX | xfer XXXXX |    9s | elapsed  42.0 min
+[542/600] r<=7 #11102      yield CLIP-LP         flat:X q= 300 r= 4.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.1 min
+[543/600] r<=7 #11102      yield CLIP-ZS         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.1 min
+[544/600] r<=7 # 9823      yield ResNet50-GTSRB  flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  42.2 min
+[545/600] r<=7 # 9823      yield CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  42.2 min
+[546/600] r<=7 # 9823      yield CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.3 min
+[547/600] r<=7 # 5897      yield ResNet50-GTSRB  flat:X q= 300 r= 6.2 | aware XXXXX | xfer XXXXX |    4s | elapsed  42.3 min
+[548/600] r<=7 # 5897      yield CLIP-LP         flat:X q= 300 r= 2.7 | aware XXXXX | xfer XXX.. |    3s | elapsed  42.4 min
+[549/600] r<=7 # 5897      yield CLIP-ZS         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  42.5 min
+[550/600] r<=7 # 1930      yield ResNet50-GTSRB  flat:X q= 600 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  42.5 min
+[551/600] r<=7 # 1930      yield CLIP-LP         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.6 min
+[552/600] r<=7 # 1930      yield CLIP-ZS         flat:X q= 300 r= 4.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.6 min
+[553/600] r<=7 #10846      yield ResNet50-GTSRB  flat:X q= 300 r= 5.9 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.7 min
+[554/600] r<=7 #10846      yield CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.8 min
+[555/600] r<=7 #10846      yield CLIP-ZS         flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  42.8 min
+[556/600] r<=7 # 8590    caution ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  42.9 min
+[557/600] r<=7 # 8590    caution CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  42.9 min
+[558/600] r<=7 # 8590    caution CLIP-ZS         flat:X q= 300 r= 3.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.0 min
+[559/600] r<=7 # 2974    caution ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  43.1 min
+[560/600] r<=7 # 2974    caution CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  43.1 min
+[561/600] r<=7 # 2974    caution CLIP-ZS         flat:X q= 300 r= 5.7 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.2 min
+[562/600] r<=7 #10320    caution ResNet50-GTSRB  flat:. q=1500 r= 1.0 | aware ..... | xfer ..... |   13s | elapsed  43.4 min
+[563/600] r<=7 #10320    caution CLIP-LP         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.4 min
+[564/600] r<=7 #10320    caution CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.5 min
+[565/600] r<=7 # 7196    caution ResNet50-GTSRB  flat:X q= 300 r= 4.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.5 min
+[566/600] r<=7 # 7196    caution CLIP-LP         flat:X q= 300 r= 3.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.6 min
+[567/600] r<=7 # 7196    caution CLIP-ZS         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXX. |    3s | elapsed  43.7 min
+[568/600] r<=7 # 7797    caution ResNet50-GTSRB  flat:X q= 300 r= 6.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  43.7 min
+[569/600] r<=7 # 7797    caution CLIP-LP         flat:X q= 300 r= 4.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.8 min
+[570/600] r<=7 # 7797    caution CLIP-ZS         flat:X q= 300 r= 5.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.8 min
+[571/600] r<=7 #  398         70 ResNet50-GTSRB  flat:X q= 300 r= 5.1 | aware XXXXX | xfer XXXXX |    3s | elapsed  43.9 min
+[572/600] r<=7 #  398         70 CLIP-LP         flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    4s | elapsed  43.9 min
+[573/600] r<=7 #  398         70 CLIP-ZS         flat:X q= 300 r= 4.8 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.0 min
+[574/600] r<=7 # 4862         70 ResNet50-GTSRB  flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.1 min
+[575/600] r<=7 # 4862         70 CLIP-LP         flat:X q= 300 r= 4.2 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.1 min
+[576/600] r<=7 # 4862         70 CLIP-ZS         flat:X q= 300 r= 5.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.2 min
+[577/600] r<=7 # 7914         70 ResNet50-GTSRB  flat:X q= 300 r= 6.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.2 min
+[578/600] r<=7 # 7914         70 CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.3 min
+[579/600] r<=7 # 7914         70 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.4 min
+[580/600] r<=7 # 6795         70 ResNet50-GTSRB  flat:X q= 300 r= 6.3 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.4 min
+[581/600] r<=7 # 6795         70 CLIP-LP         flat:X q= 300 r= 6.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.5 min
+[582/600] r<=7 # 6795         70 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.5 min
+[583/600] r<=7 #11944         70 ResNet50-GTSRB  flat:X q= 300 r= 5.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.6 min
+[584/600] r<=7 #11944         70 CLIP-LP         flat:X q= 300 r= 6.8 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.6 min
+[585/600] r<=7 #11944         70 CLIP-ZS         flat:X q= 300 r= 5.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.7 min
+[586/600] r<=7 # 4843         60 ResNet50-GTSRB  flat:X q= 300 r= 6.4 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.8 min
+[587/600] r<=7 # 4843         60 CLIP-LP         flat:X q= 300 r= 5.5 | aware XXXXX | xfer XXXXX |    3s | elapsed  44.8 min
+[588/600] r<=7 # 4843         60 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  44.9 min
+[589/600] r<=7 # 4589         60 ResNet50-GTSRB  flat:X q= 300 r= 1.0 | aware XXXXX | xfer XXXXX |    5s | elapsed  45.0 min
+[590/600] r<=7 # 4589         60 CLIP-LP         flat:X q= 300 r= 2.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  45.0 min
+[591/600] r<=7 # 4589         60 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  45.1 min
+[592/600] r<=7 # 5136         60 ResNet50-GTSRB  flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  45.1 min
+[593/600] r<=7 # 5136         60 CLIP-LP         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  45.2 min
+[594/600] r<=7 # 5136         60 CLIP-ZS         flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  45.3 min
+[595/600] r<=7 #12589         60 ResNet50-GTSRB  flat:X q= 300 r= 5.7 | aware XXXXX | xfer XXXXX |    4s | elapsed  45.3 min
+[596/600] r<=7 #12589         60 CLIP-LP         flat:X q= 300 r= 6.9 | aware XXXXX | xfer XXXXX |    4s | elapsed  45.4 min
+[597/600] r<=7 #12589         60 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    4s | elapsed  45.4 min
+[598/600] r<=7 # 7338         60 ResNet50-GTSRB  flat:X q= 300 r= 2.3 | aware XXXXX | xfer XXXXX |    3s | elapsed  45.5 min
+[599/600] r<=7 # 7338         60 CLIP-LP         flat:X q= 300 r= 6.6 | aware XXXXX | xfer XXXXX |    3s | elapsed  45.5 min
+[600/600] r<=7 # 7338         60 CLIP-ZS         flat:X q= 300 r= 7.0 | aware XXXXX | xfer XXXXX |    3s | elapsed  45.6 min
+Table 1 - Clean baseline on the fixed 50-image subset (selected in Exp 1 with ResNet50 + CLIP-ZS)
+model                      flat          15deg          30deg          45deg          60deg          90deg
+ResNet50-GTSRB    100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00
+CLIP-LP            98% p_y=0.96   98% p_y=0.94   98% p_y=0.94   96% p_y=0.93   94% p_y=0.92   94% p_y=0.90
+CLIP-ZS           100% p_y=0.23   82% p_y=0.23   70% p_y=0.23   66% p_y=0.23   62% p_y=0.23   66% p_y=0.23
+  (accuracy, mean softmax probability of the true class)
+
+Table 2 - ASR (Eq. 13, conditional) at r_max = 15 px  [headline]
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            96%    96%    96%    96%    96%    96%   9.8
+ResNet50-GTSRB   flat->curved (transfer)    96%    96%    96%    96%    96%    96%   9.6
+CLIP-LP          curved (aware)           100%    98%    98%    98%    98%    98%   11.3
+CLIP-LP          flat->curved (transfer)   100%   100%    98%    98%    98%    98%   10.6
+CLIP-ZS          curved (aware)           100%   100%   100%   100%   100%   100%   11.1
+CLIP-ZS          flat->curved (transfer)   100%   100%   100%   100%    97%    97%   11.3
+
+Table 2b - ASR (Eq. 13, conditional) at r_max = 3 px
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            66%    66%    66%    66%    66%    66%   1.9
+ResNet50-GTSRB   flat->curved (transfer)    66%    66%    64%    62%    64%    64%   1.9
+CLIP-LP          curved (aware)            88%    90%    90%    92%    89%    87%   2.3
+CLIP-LP          flat->curved (transfer)    88%    82%    78%    77%    77%    68%   2.2
+CLIP-ZS          curved (aware)           100%   100%   100%    94%    94%    94%   2.4
+CLIP-ZS          flat->curved (transfer)   100%    98%    97%    94%    90%    88%   2.5
+
+Table 2b - ASR (Eq. 13, conditional) at r_max = 5 px
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            82%    84%    84%    84%    84%    84%   3.7
+ResNet50-GTSRB   flat->curved (transfer)    82%    82%    82%    82%    82%    82%   3.6
+CLIP-LP          curved (aware)            98%    98%    98%    92%    94%    91%   4.1
+CLIP-LP          flat->curved (transfer)    98%    96%    94%    90%    87%    85%   4.3
+CLIP-ZS          curved (aware)            98%   100%   100%   100%    97%    97%   4.3
+CLIP-ZS          flat->curved (transfer)    98%    98%    97%    97%    97%    94%   4.4
+
+Table 2b - ASR (Eq. 13, conditional) at r_max = 7 px
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)            96%    96%    96%    96%    96%    96%   5.7
+ResNet50-GTSRB   flat->curved (transfer)    96%    96%    96%    96%    96%    96%   5.6
+CLIP-LP          curved (aware)            98%    96%    96%    96%    96%    94%   5.9
+CLIP-LP          flat->curved (transfer)    98%    96%    92%    92%    87%    83%   5.6
+CLIP-ZS          curved (aware)           100%   100%    97%   100%   100%   100%   6.3
+CLIP-ZS          flat->curved (transfer)   100%   100%   100%   100%   100%    97%   6.2
+
+Table 3 - Radius sweep: ASR (conditional) vs r_max
+model            condition                       r<=3    r<=5    r<=7   r<=15
+ResNet50-GTSRB   flat                             66%     82%     96%     96%
+ResNet50-GTSRB   curved aware 45deg               66%     84%     96%     96%
+ResNet50-GTSRB   curved aware 90deg               66%     84%     96%     96%
+ResNet50-GTSRB   flat->curved 45deg               62%     82%     96%     96%
+ResNet50-GTSRB   flat->curved 90deg               64%     82%     96%     96%
+CLIP-LP          flat                             88%     98%     98%    100%
+CLIP-LP          curved aware 45deg               92%     92%     96%     98%
+CLIP-LP          curved aware 90deg               87%     91%     94%     98%
+CLIP-LP          flat->curved 45deg               77%     90%     92%     98%
+CLIP-LP          flat->curved 90deg               68%     85%     83%     98%
+CLIP-ZS          flat                            100%     98%    100%    100%
+CLIP-ZS          curved aware 45deg               94%    100%    100%    100%
+CLIP-ZS          curved aware 90deg               94%     97%    100%    100%
+CLIP-ZS          flat->curved 45deg               94%     97%    100%    100%
+CLIP-ZS          flat->curved 90deg               88%     94%     97%     97%
+total 2736s
+exit=0

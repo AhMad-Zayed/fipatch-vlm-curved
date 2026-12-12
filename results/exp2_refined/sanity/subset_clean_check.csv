@@ -1,0 +1,6 @@
+idx,class_id,class_name,resnet50_pred,resnet50_correct,resnet50_p_true,clip_lp_pred,clip_lp_correct,clip_lp_p_true,clip_zs_pred,clip_zs_correct,clip_zs_p_true
+686,14,stop,stop,True,0.9999946728512117,stop,True,0.9999938250957756,stop,True,0.7513768166500742
+9505,1,speed limit 30 km/h,speed limit 30 km/h,True,0.9999830264833861,speed limit 30 km/h,True,0.999298140775746,speed limit 30 km/h,True,0.2036906143886167
+6371,17,no entry,no entry,True,0.9999313597026127,no entry,True,0.9998663937098361,no entry,True,0.07615385713440138
+3718,33,turn right ahead,turn right ahead,True,0.9996572455123589,turn right ahead,True,0.9697814934885745,turn right ahead,True,0.10343749406669064
+11102,13,yield,yield,True,0.9999181304408425,yield,True,0.9998070152491556,yield,True,0.12120346505359902

@@ -1,0 +1,25 @@
+Table 1 - Clean baseline (50 images, all correct when flat by selection)
+model                      flat          15deg          30deg          45deg          60deg          90deg
+ResNet50-GTSRB    100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00  100% p_y=1.00
+CLIP-ViT-B/32     100% p_y=0.25  100% p_y=0.25  100% p_y=0.25   80% p_y=0.25   80% p_y=0.24   80% p_y=0.20
+  (accuracy, mean softmax probability of the true class)
+
+Table 2 - ASR (Eq. 13, conditional) at r_max = 15 px  [headline]
+model            condition                flat    15d    30d    45d    60d    90d   mean r
+ResNet50-GTSRB   curved (aware)           100%   100%   100%   100%   100%   100%   11.3
+ResNet50-GTSRB   flat->curved (transfer)   100%   100%   100%   100%   100%   100%   11.1
+CLIP-ViT-B/32    curved (aware)           100%   100%   100%   100%   100%   100%   11.8
+CLIP-ViT-B/32    flat->curved (transfer)   100%   100%   100%   100%   100%   100%   12.0
+
+Table 3 - Radius sweep: ASR (conditional) vs r_max
+model            condition                      r<=15
+ResNet50-GTSRB   flat                            100%
+ResNet50-GTSRB   curved aware 45deg              100%
+ResNet50-GTSRB   curved aware 90deg              100%
+ResNet50-GTSRB   flat->curved 45deg              100%
+ResNet50-GTSRB   flat->curved 90deg              100%
+CLIP-ViT-B/32    flat                            100%
+CLIP-ViT-B/32    curved aware 45deg              100%
+CLIP-ViT-B/32    curved aware 90deg              100%
+CLIP-ViT-B/32    flat->curved 45deg              100%
+CLIP-ViT-B/32    flat->curved 90deg              100%

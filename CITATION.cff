@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below, and cite the original FIPatch paper."
+type: software
+title: "FIPatch on Curved Surfaces and Vision-Language Models"
+abstract: >-
+  An independent, digital-domain reimplementation and extension of the FIPatch fluorescent-ink
+  adversarial patch, evaluating curvature-aware optimization and transfer to CLIP classifiers on GTSRB.
+authors:
+  - given-names: Ahmad
+    family-names: Zayed
+license: MIT
+repository-code: "https://github.com/AhMad-Zayed/fipatch-vlm-curved"
+date-released: "2026-12-10"
+keywords:
+  - adversarial patch
+  - traffic sign recognition
+  - robustness
+  - CLIP
+  - GTSRB
+references:
+  - type: conference-paper
+    title: "The Fluorescent Veil: A Stealthy and Effective Physical Adversarial Patch Against Traffic Sign Recognition"
+    authors:
+      - given-names: Shuai
+        family-names: Yuan
+      - given-names: Xingshuo
+        family-names: Han
+      - given-names: Hongwei
+        family-names: Li
+      - given-names: Guowen
+        family-names: Xu
+      - given-names: Wenbo
+        family-names: Jiang
+      - given-names: Tao
+        family-names: Ni
+      - given-names: Qingchuan
+        family-names: Zhao
+      - given-names: Yuguang
+        family-names: Fang
+    collection-title: "Advances in Neural Information Processing Systems 38 (NeurIPS 2025)"
+    year: 2025
+    url: "https://papers.nips.cc/paper_files/paper/2025/hash/8e608f20d2bc14ffe312635285e0125c-Abstract-Conference.html"

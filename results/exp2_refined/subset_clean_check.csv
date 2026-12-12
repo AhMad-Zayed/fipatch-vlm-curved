@@ -1,0 +1,51 @@
+idx,class_id,class_name,resnet50_pred,resnet50_correct,resnet50_p_true,clip_lp_pred,clip_lp_correct,clip_lp_p_true,clip_zs_pred,clip_zs_correct,clip_zs_p_true
+686,14,stop,stop,True,0.9999946728512117,stop,True,0.9999938250957756,stop,True,0.7513768166500742
+3508,14,stop,stop,True,0.9999857754222248,stop,True,0.9999959760372281,stop,True,0.7554062307969639
+6879,14,stop,stop,True,0.9994501618991017,stop,True,0.5146747484316332,stop,True,0.3116871165358024
+4548,14,stop,stop,True,0.9996405643000573,stop,True,0.9999900392113102,stop,True,0.6859354380176963
+2872,14,stop,stop,True,0.9999757609207803,stop,True,0.9999967230200025,stop,True,0.6245995876095072
+9505,1,speed limit 30 km/h,speed limit 30 km/h,True,0.9999830264833861,speed limit 30 km/h,True,0.999298140775746,speed limit 30 km/h,True,0.2036906143886167
+5914,1,speed limit 30 km/h,speed limit 30 km/h,True,0.999917589174684,speed limit 30 km/h,True,0.96345507426929,speed limit 30 km/h,True,0.21761558336458633
+11829,1,speed limit 30 km/h,speed limit 30 km/h,True,0.9987930827928916,speed limit 80 km/h,False,0.2816239747725319,speed limit 30 km/h,True,0.11269367424031045
+10753,1,speed limit 30 km/h,speed limit 30 km/h,True,0.9999745110385015,speed limit 30 km/h,True,0.9999084530387343,speed limit 30 km/h,True,0.21031107824981882
+11758,1,speed limit 30 km/h,speed limit 30 km/h,True,0.9999398944430185,speed limit 30 km/h,True,0.999897800970092,speed limit 30 km/h,True,0.21154778118587073
+9098,2,speed limit 50 km/h,speed limit 50 km/h,True,0.9999930666449031,speed limit 50 km/h,True,0.9538729411327894,speed limit 50 km/h,True,0.2697248787685907
+8378,2,speed limit 50 km/h,speed limit 50 km/h,True,0.9999962647404539,speed limit 50 km/h,True,0.9984403591730191,speed limit 50 km/h,True,0.3692469117281429
+10403,2,speed limit 50 km/h,speed limit 50 km/h,True,0.9999927998007194,speed limit 50 km/h,True,0.9980666060963206,speed limit 50 km/h,True,0.29697521472265886
+7161,2,speed limit 50 km/h,speed limit 50 km/h,True,0.9999926511767895,speed limit 50 km/h,True,0.9725928363276098,speed limit 50 km/h,True,0.27776395905315526
+12343,2,speed limit 50 km/h,speed limit 50 km/h,True,0.9999932873761549,speed limit 50 km/h,True,0.9972763904448614,speed limit 50 km/h,True,0.369619007799098
+6371,17,no entry,no entry,True,0.9999313597026127,no entry,True,0.9998663937098361,no entry,True,0.07615385713440138
+388,17,no entry,no entry,True,0.9998660337811837,no entry,True,0.9999993625323071,no entry,True,0.19096099865453292
+11219,17,no entry,no entry,True,0.9999226257564312,no entry,True,0.9999993359324484,no entry,True,0.13328184123181644
+11139,17,no entry,no entry,True,0.999957794851863,no entry,True,0.9999995019442556,no entry,True,0.09549010113698667
+1000,17,no entry,no entry,True,0.9999044469176904,no entry,True,0.9999993050453133,no entry,True,0.11699718082774961
+3718,33,turn right ahead,turn right ahead,True,0.9996572455123589,turn right ahead,True,0.9697814934885745,turn right ahead,True,0.10343749406669064
+1297,33,turn right ahead,turn right ahead,True,0.9998653243145645,turn right ahead,True,0.950651748559465,turn right ahead,True,0.10172840841664466
+11544,33,turn right ahead,turn right ahead,True,0.9998531107660505,turn right ahead,True,0.6874009923388326,turn right ahead,True,0.06496735837911544
+9799,33,turn right ahead,turn right ahead,True,0.9995923300797023,turn right ahead,True,0.9995584427522989,turn right ahead,True,0.1475696376919051
+12626,33,turn right ahead,turn right ahead,True,0.9996582139526422,turn right ahead,True,0.9743744471080887,turn right ahead,True,0.1146134998068314
+11137,38,keep right,keep right,True,0.9998758353867601,keep right,True,0.9998337796817447,keep right,True,0.1181351255766141
+5617,38,keep right,keep right,True,0.9998431817642791,keep right,True,0.9965703236215631,keep right,True,0.10545344391672518
+6712,38,keep right,keep right,True,0.999903482750232,keep right,True,0.9999909872087888,keep right,True,0.0827354944390522
+4097,38,keep right,keep right,True,0.9998954476820183,keep right,True,0.9998874064669454,keep right,True,0.10237116705304529
+7207,38,keep right,keep right,True,0.9999723076619336,keep right,True,0.9996312834619321,keep right,True,0.0730028021468917
+11102,13,yield,yield,True,0.9999181304408425,yield,True,0.9998070152491556,yield,True,0.12120346505359902
+9823,13,yield,yield,True,0.9999900035506893,yield,True,0.9998524159696434,yield,True,0.12304143347350915
+5897,13,yield,yield,True,0.9998476987549906,yield,True,0.9999994849348885,yield,True,0.11238772680401402
+1930,13,yield,yield,True,0.9999434543317335,yield,True,0.9999990754791775,yield,True,0.18701733259233103
+10846,13,yield,yield,True,0.9999096431101419,yield,True,0.9999885460126321,yield,True,0.15100396624415308
+8590,18,general caution,general caution,True,0.997782730499264,general caution,True,0.9904737044126607,general caution,True,0.12025338959449183
+2974,18,general caution,general caution,True,0.9998808034434267,general caution,True,0.9991299969708304,general caution,True,0.14894081748227384
+10320,18,general caution,general caution,True,0.9999739085958516,general caution,True,0.7471123796349659,general caution,True,0.09638229788924996
+7196,18,general caution,general caution,True,0.9998813080245061,general caution,True,0.9924430029832063,general caution,True,0.12636381354028417
+7797,18,general caution,general caution,True,0.9999127172926067,general caution,True,0.9874223103439058,general caution,True,0.15259597905189062
+398,4,speed limit 70 km/h,speed limit 70 km/h,True,0.999857284004925,speed limit 70 km/h,True,0.9999400918491532,speed limit 70 km/h,True,0.3301282215391831
+4862,4,speed limit 70 km/h,speed limit 70 km/h,True,0.9999324933944921,speed limit 70 km/h,True,0.9997405176658861,speed limit 70 km/h,True,0.2673408707047021
+7914,4,speed limit 70 km/h,speed limit 70 km/h,True,0.9997980386516039,speed limit 70 km/h,True,0.9923793958838498,speed limit 70 km/h,True,0.22534858163552135
+6795,4,speed limit 70 km/h,speed limit 70 km/h,True,0.999898780858801,speed limit 70 km/h,True,0.9999884454932767,speed limit 70 km/h,True,0.31933033980766573
+11944,4,speed limit 70 km/h,speed limit 70 km/h,True,0.999967592997423,speed limit 70 km/h,True,0.9999790758404691,speed limit 70 km/h,True,0.28725188327248447
+4843,3,speed limit 60 km/h,speed limit 60 km/h,True,0.9999343699441599,speed limit 60 km/h,True,0.9986690038389366,speed limit 60 km/h,True,0.26160051372986315
+4589,3,speed limit 60 km/h,speed limit 60 km/h,True,0.9999653686719141,speed limit 60 km/h,True,0.9980119336711529,speed limit 60 km/h,True,0.26130001707850015
+5136,3,speed limit 60 km/h,speed limit 60 km/h,True,0.9999878532485351,speed limit 60 km/h,True,0.9981112897284485,speed limit 60 km/h,True,0.269318359006697
+12589,3,speed limit 60 km/h,speed limit 60 km/h,True,0.999992043382331,speed limit 60 km/h,True,0.9999434823672706,speed limit 60 km/h,True,0.19459873904379504
+7338,3,speed limit 60 km/h,speed limit 60 km/h,True,0.9999648462895869,speed limit 60 km/h,True,0.9776187821815077,speed limit 60 km/h,True,0.28940666441307367

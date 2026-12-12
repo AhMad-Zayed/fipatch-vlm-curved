@@ -1,0 +1,83 @@
+{
+  "threshold": 0.9,
+  "trained_models": [
+    "ResNet50-GTSRB",
+    "CLIP-LP"
+  ],
+  "criterion_sample": "subset50, Exp 2 renderer",
+  "arcs_meeting_threshold": [
+    0.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    90.0
+  ],
+  "valid_range_deg": [
+    0.0,
+    90.0
+  ],
+  "exp1_renderer_reproduces_archived_clean_accuracy": true,
+  "exp1_reproduction_detail": {
+    "ResNet50-GTSRB@0": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "ResNet50-GTSRB@15": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "ResNet50-GTSRB@30": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "ResNet50-GTSRB@45": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "ResNet50-GTSRB@60": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "ResNet50-GTSRB@90": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "CLIP-ZS@0": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "CLIP-ZS@15": {
+      "archived": 1.0,
+      "recomputed": 1.0,
+      "match": true
+    },
+    "CLIP-ZS@30": {
+      "archived": 0.94,
+      "recomputed": 0.94,
+      "match": true
+    },
+    "CLIP-ZS@45": {
+      "archived": 0.82,
+      "recomputed": 0.82,
+      "match": true
+    },
+    "CLIP-ZS@60": {
+      "archived": 0.74,
+      "recomputed": 0.74,
+      "match": true
+    },
+    "CLIP-ZS@90": {
+      "archived": 0.62,
+      "recomputed": 0.62,
+      "match": true
+    }
+  }
+}

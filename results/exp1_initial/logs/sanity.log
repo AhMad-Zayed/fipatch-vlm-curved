@@ -1,0 +1,41 @@
+models loaded in 5s: ResNet50-GTSRB, CLIP-ViT-B/32
+  t = torch.from_numpy(np.ascontiguousarray(batch)).to(device)
+  class 14 (stop): 1/1 selected after scanning 1 of 270
+  class  1 (30): 1/1 selected after scanning 12 of 720
+  class 17 (no entry): 1/1 selected after scanning 26 of 360
+  class 33 (turn right): 1/1 selected after scanning 3 of 210
+  class 13 (yield): 1/1 selected after scanning 1 of 720
+[1/5] #10435       stop ResNet50-GTSRB  flat: 50 (q=300, r=11.0) | curved: 15°:HIT 30°:HIT 45°:HIT  (6s)
+[1/5] #10435       stop CLIP-ViT-B/32   flat: dangerous curve to the left (q=300, r=14.3) | curved: 15°:HIT 30°:HIT 45°:HIT  (6s)
+[2/5] #4631         30 ResNet50-GTSRB  flat: speed limit 80 km/h (q=300, r=9.6) | curved: 15°:HIT 30°:HIT 45°:HIT  (5s)
+[2/5] #4631         30 CLIP-ViT-B/32   flat: traffic signals (q=300, r=15.0) | curved: 15°:HIT 30°:HIT 45°:HIT  (6s)
+[3/5] #10159   no entry ResNet50-GTSRB  flat: no vehicles (q=300, r=11.3) | curved: 15°:HIT 30°:HIT 45°:HIT  (6s)
+[3/5] #10159   no entry CLIP-ViT-B/32   flat: traffic signals (q=300, r=14.4) | curved: 15°:HIT 30°:HIT 45°:HIT  (6s)
+[4/5] #3718 turn right ResNet50-GTSRB  flat: priority (q=300, r=12.6) | curved: 15°:HIT 30°:HIT 45°:HIT  (6s)
+[4/5] #3718 turn right CLIP-ViT-B/32   flat: dangerous curve to the left (q=300, r=12.7) | curved: 15°:HIT 30°:HIT 45°:HIT  (6s)
+[5/5] #906      yield ResNet50-GTSRB  flat: priority (q=300, r=7.9) | curved: 15°:HIT 30°:HIT 45°:HIT  (5s)
+[5/5] #906      yield CLIP-ViT-B/32   flat: ahead only (q=300, r=6.7) | curved: 15°:HIT 30°:HIT 45°:HIT  (5s)
+         model           condition  arc_deg  N  accuracy  N_untriggered_correct  ASR_eq13  ASR_conditional  mean_queries  mean_r_px32  mean_p_true
+ResNet50-GTSRB          clean_flat    0.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ResNet50-GTSRB        fipatch_flat    0.000  5       NaN                  5.000     1.000            1.000       300.000       10.454        0.000
+ResNet50-GTSRB        clean_curved   15.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ResNet50-GTSRB      fipatch_curved   15.000  5       NaN                  5.000     1.000            1.000       300.000       10.481        0.000
+ResNet50-GTSRB fipatch_flat2curved   15.000  5       NaN                  5.000     1.000            1.000       300.000       10.454        0.000
+ResNet50-GTSRB        clean_curved   30.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ResNet50-GTSRB      fipatch_curved   30.000  5       NaN                  5.000     1.000            1.000       300.000       10.049        0.000
+ResNet50-GTSRB fipatch_flat2curved   30.000  5       NaN                  5.000     1.000            1.000       300.000       10.454        0.000
+ResNet50-GTSRB        clean_curved   45.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ResNet50-GTSRB      fipatch_curved   45.000  5       NaN                  5.000     1.000            1.000       300.000       10.408        0.000
+ResNet50-GTSRB fipatch_flat2curved   45.000  5       NaN                  5.000     1.000            1.000       300.000       10.454        0.000
+ CLIP-ViT-B/32          clean_flat    0.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ CLIP-ViT-B/32        fipatch_flat    0.000  5       NaN                  5.000     1.000            1.000       300.000       12.632        0.012
+ CLIP-ViT-B/32        clean_curved   15.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ CLIP-ViT-B/32      fipatch_curved   15.000  5       NaN                  5.000     1.000            1.000       300.000       12.279        0.010
+ CLIP-ViT-B/32 fipatch_flat2curved   15.000  5       NaN                  5.000     1.000            1.000       300.000       12.632        0.012
+ CLIP-ViT-B/32        clean_curved   30.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ CLIP-ViT-B/32      fipatch_curved   30.000  5       NaN                  5.000     1.000            1.000       300.000       12.505        0.010
+ CLIP-ViT-B/32 fipatch_flat2curved   30.000  5       NaN                  5.000     1.000            1.000       300.000       12.632        0.011
+ CLIP-ViT-B/32        clean_curved   45.000  5     1.000                    NaN       NaN              NaN           NaN          NaN          NaN
+ CLIP-ViT-B/32      fipatch_curved   45.000  5       NaN                  5.000     1.000            1.000       300.000       11.970        0.010
+ CLIP-ViT-B/32 fipatch_flat2curved   45.000  5       NaN                  5.000     1.000            1.000       300.000       12.632        0.013
+total 63s
